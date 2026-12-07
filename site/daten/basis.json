@@ -14,7 +14,7 @@
   "max_kgv_vs_median": 0.8,
   "min_kursziel_abstand": 0.2
  },
- "stand": "2026-11-30",
+ "stand": "2026-12-07",
  "werte": {
   "nvda": {
    "symbol": "NVDA",
@@ -23,18 +23,18 @@
    "typ": "aktie",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 150.49000549316406,
-   "kurs_datum": "2026-11-27",
-   "hoch": 239.24000549316406,
-   "tief": 125.52999877929688,
-   "ziel": 242.4278,
-   "fwd_kgv": 9.06278,
+   "kurs": 138.80999755859375,
+   "kurs_datum": "2026-12-04",
+   "hoch": 238.85824584960938,
+   "tief": 125.3296890258789,
+   "ziel": 239.10759,
+   "fwd_kgv": 8.359389,
    "kgv_median": 24.57,
-   "boersenwert_eur": 3327909111247.5,
+   "boersenwert_eur": 3094088112174.25,
    "isin": "US67066G1040",
    "sektor": "Technology",
-   "rendite_1w": 0.030894710903010214,
-   "rendite_ytd": -0.1911948813877068,
+   "rendite_1w": -0.07613893889115975,
+   "rendite_ytd": -0.2527764040014552,
    "technik": "Starker Verkauf",
    "zahlen": true,
    "zahlen_staerke": 100.0,
@@ -43,11 +43,11 @@
    "gewinn_yoy": 1.077,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.21412666,
-    "mittel_5j": 99.83323409,
-    "vol_1m": 1.34783376,
-    "vol_median_1j": 0.38402997,
-    "gd200": 202.42504684
+    "momentum_12_1": 0.11704136,
+    "mittel_5j": 100.14212053,
+    "vol_1m": 1.36799204,
+    "vol_median_1j": 0.38403012,
+    "gd200": 201.21643368
    },
    "carry": null,
    "py": {
@@ -61,7 +61,7 @@
     },
     "Pullback": {
      "e": true,
-     "s": 72.56
+     "s": 85.16
     },
     "Valuation Gap": {
      "e": true,
@@ -69,7 +69,7 @@
     },
     "Preis-Momentum": {
      "e": true,
-     "s": 92.83
+     "s": 73.41
     },
     "Profitabilität": {
      "e": true,
@@ -81,7 +81,7 @@
     },
     "FCF-Rendite": {
      "e": false,
-     "s": 45.52
+     "s": 49.35
     },
     "Gewinnrevisionen": {
      "e": true,
@@ -89,45 +89,45 @@
     },
     "Niedrige Volatilität": {
      "e": false,
-     "s": 6.82
+     "s": 5.22
     }
    },
    "kz": {
-    "kurs": 150.49000549,
-    "abstand_hoch": 0.37096639,
-    "position_spanne": 0.21950581,
-    "momentum_12_1": 0.21412666,
-    "abweichung_mittel_5j": 0.50741391,
-    "mittel_5j": 99.83323409,
-    "vol_1m": 1.34783376,
-    "vol_median_1j": 0.38402997,
-    "vol_verhaeltnis": 3.50970979,
-    "gd200": 202.42504684,
-    "abstand_gd200": -0.2565643,
-    "rendite_3m": -0.3074769,
-    "kurs_3m": 217.30683899,
-    "saison": -0.0103968,
-    "saison_quote": 0.45454545,
-    "boersenwert_eur": 3327909111247.5,
+    "kurs": 138.80999756,
+    "abstand_hoch": 0.41886035,
+    "position_spanne": 0.11873936,
+    "momentum_12_1": 0.11704136,
+    "abweichung_mittel_5j": 0.38613,
+    "mittel_5j": 100.14212053,
+    "vol_1m": 1.36799204,
+    "vol_median_1j": 0.38403012,
+    "vol_verhaeltnis": 3.56219984,
+    "gd200": 201.21643368,
+    "abstand_gd200": -0.31014582,
+    "rendite_3m": -0.39578299,
+    "kurs_3m": 229.7353363,
+    "saison": 0.05355887,
+    "saison_quote": 0.63636364,
+    "boersenwert_eur": 3094088112174.25,
     "umsatzwachstum": 1.032,
     "gewinnwachstum": 1.077,
-    "kursziel_abstand": 0.61092293,
-    "hoch": 239.24000549,
-    "tief": 125.52999878,
-    "vol_1j": 0.52273031,
-    "ziel": 242.4278,
-    "fwd_kgv": 9.06278,
+    "kursziel_abstand": 0.72255309,
+    "hoch": 238.85824585,
+    "tief": 125.32968903,
+    "vol_1j": 0.52913137,
+    "ziel": 239.10759,
+    "fwd_kgv": 8.359389,
     "kgv_median": 24.57,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
-    "ko_risiko": 0.04958678,
-    "kgv_rel": 0.36885551,
+    "ko_risiko": 0.05371901,
+    "kgv_rel": 0.34022747,
     "roe": 1.17364,
     "schulden": 11040000000.0,
     "cash": 10605000000.0,
     "ebitda": 144552000000.0,
     "nd_ebitda": 0.0030093,
-    "fcf_rendite": 0.02731002,
+    "fcf_rendite": 0.02960799,
     "eps_neu": 16.60528,
     "eps_alt": 12.99922,
     "eps_revision": 0.27740588
@@ -137,7 +137,7 @@
     "anker": {
      "bis": "2026-10-31",
      "eps": 8.39,
-     "kgv": 17.93683,
+     "kgv": 16.544696,
      "fin": "USD",
      "umgerechnet": false,
      "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
@@ -172,10 +172,10 @@
     },
     "t": {
      "g": {
-      "d": 0.268581,
-      "b": 0.7168,
-      "u": 0.942159,
-      "q": "Konsens für das nächste Geschäftsjahr: +71,7 % (55 Analysten). Upside und Downside aus der höchsten (+13,1 %) und der niedrigsten Schätzung (−26,1 %) gegenüber dem Mittel."
+      "d": 0.270723,
+      "b": 0.7197,
+      "u": 0.945439,
+      "q": "Konsens für das nächste Geschäftsjahr: +72,0 % (55 Analysten). Upside und Downside aus der höchsten (+13,1 %) und der niedrigsten Schätzung (−26,1 %) gegenüber dem Mittel."
      },
      "v": {
       "d": -0.130435,
@@ -184,20 +184,20 @@
       "q": "Basis: das KGV bleibt, wie es ist. Für Upside und Downside fehlt eine ausreichende KGV-Historie: pauschal +15 % / −13 %."
      },
      "div": {
-      "b": 0.003483,
+      "b": 0.003454,
       "q": "Dividendenrendite der letzten zwölf Monate: 0,3 %, in allen Szenarien gleich."
      }
     },
     "bew": {
-     "kgv": 9.06278,
+     "kgv": 8.359389,
      "median": 24.57
     },
     "analysten": 55,
-    "kurs": 150.490005,
+    "kurs": 138.809998,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
-    "termin": null,
+    "stand": "2026-12-04",
+    "termin": "2027-02-24",
     "f": [
      {
       "k": "wachstum",
@@ -211,7 +211,7 @@
      },
      {
       "k": "vol",
-      "t": "Die Kurse schwanken gerade 3,5-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "t": "Die Kurse schwanken gerade 3,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
      }
     ]
@@ -224,19 +224,19 @@
    "typ": "aktie",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 234.7899932861328,
-   "kurs_datum": "2026-11-27",
+   "kurs": 218.60000610351562,
+   "kurs_datum": "2026-12-04",
    "hoch": 357.5299987792969,
    "tief": 193.41000366210938,
-   "ziel": 266.9097,
-   "fwd_kgv": 8.566732,
+   "ziel": 264.63696,
+   "fwd_kgv": 7.953881,
    "kgv_median": 11.1483,
-   "boersenwert_eur": 83686048153.0918,
+   "boersenwert_eur": 78536536989.98047,
    "isin": "US00724F1012",
    "sektor": "Technology",
-   "rendite_1w": 0.059139304598974984,
-   "rendite_ytd": -0.32915226195782665,
-   "technik": "Verkaufen",
+   "rendite_1w": -0.06895518397535305,
+   "rendite_ytd": -0.3754106911539742,
+   "technik": "Starker Verkauf",
    "zahlen": true,
    "zahlen_staerke": 63.125,
    "zahlen_text": "Umsatz +13 % YoY, Gewinn +10 % YoY (Vorjahresquartal)",
@@ -244,17 +244,17 @@
    "gewinn_yoy": 0.105,
    "earnings": "2026-12-09",
    "f": {
-    "momentum_12_1": -0.21840086,
-    "mittel_5j": 411.08165024,
-    "vol_1m": 0.32454708,
+    "momentum_12_1": -0.23961076,
+    "mittel_5j": 409.29694392,
+    "vol_1m": 0.33886027,
     "vol_median_1j": 0.4049894,
-    "gd200": 245.69649963
+    "gd200": 244.69394951
    },
    "carry": null,
    "py": {
     "Large Cap": {
      "e": true,
-     "s": 58.6
+     "s": 57.54
     },
     "Earnings Momentum": {
      "e": true,
@@ -262,11 +262,11 @@
     },
     "Pullback": {
      "e": true,
-     "s": 68.48
+     "s": 80.81
     },
     "Valuation Gap": {
      "e": true,
-     "s": 55.26
+     "s": 64.42
     },
     "Preis-Momentum": {
      "e": false,
@@ -286,59 +286,59 @@
     },
     "Gewinnrevisionen": {
      "e": true,
-     "s": 51.85
+     "s": 54.36
     },
     "Niedrige Volatilität": {
      "e": false,
-     "s": 32.55
+     "s": 32.12
     }
    },
    "kz": {
-    "kurs": 234.78999329,
-    "abstand_hoch": 0.34329988,
-    "position_spanne": 0.25213253,
-    "momentum_12_1": -0.21840086,
-    "abweichung_mittel_5j": -0.42884828,
-    "mittel_5j": 411.08165024,
-    "vol_1m": 0.32454708,
+    "kurs": 218.6000061,
+    "abstand_hoch": 0.38858276,
+    "position_spanne": 0.15348527,
+    "momentum_12_1": -0.23961076,
+    "abweichung_mittel_5j": -0.46591342,
+    "mittel_5j": 409.29694392,
+    "vol_1m": 0.33886027,
     "vol_median_1j": 0.4049894,
-    "vol_verhaeltnis": 0.80137179,
-    "gd200": 245.69649963,
-    "abstand_gd200": -0.04439016,
-    "rendite_3m": -0.19460071,
-    "kurs_3m": 291.51998901,
-    "saison": -0.02177736,
-    "saison_quote": 0.45454545,
-    "boersenwert_eur": 83686048153.0918,
+    "vol_verhaeltnis": 0.83671392,
+    "gd200": 244.69394951,
+    "abstand_gd200": -0.1066391,
+    "rendite_3m": -0.17976812,
+    "kurs_3m": 266.51000977,
+    "saison": 0.01520254,
+    "saison_quote": 0.54545455,
+    "boersenwert_eur": 78536536989.98047,
     "umsatzwachstum": 0.129,
     "gewinnwachstum": 0.105,
-    "kursziel_abstand": 0.13680186,
+    "kursziel_abstand": 0.21059905,
     "hoch": 357.52999878,
     "tief": 193.41000366,
-    "vol_1j": 0.41978148,
-    "ziel": 266.9097,
-    "fwd_kgv": 8.566732,
+    "vol_1j": 0.42151574,
+    "ziel": 264.63696,
+    "fwd_kgv": 7.953881,
     "kgv_median": 11.1483,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.02892562,
-    "kgv_rel": 0.76843393,
+    "kgv_rel": 0.71346133,
     "roe": 0.61902,
     "schulden": 6648000000.0,
     "cash": 5431000000.0,
     "ebitda": 9815000000.0,
     "nd_ebitda": 0.12399389,
-    "fcf_rendite": 0.10226634,
-    "eps_neu": 27.40718,
-    "eps_alt": 27.35649,
-    "eps_revision": 0.00185294
+    "fcf_rendite": 0.10984041,
+    "eps_neu": 27.48344,
+    "eps_alt": 27.36405,
+    "eps_revision": 0.00436302
    },
    "sz": {
     "m": "gewinn",
     "anker": {
      "bis": "2026-08-31",
      "eps": 23.65,
-     "kgv": 9.927695,
+     "kgv": 9.243129,
      "fin": "USD",
      "umgerechnet": false,
      "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
@@ -368,15 +368,15 @@
      "2027-08-31"
     ],
     "konsens_q": {
-     "eps": 6.32884,
-     "n": 29
+     "eps": 6.32888,
+     "n": 30
     },
     "t": {
      "g": {
-      "d": -0.073503,
-      "b": 0.1201,
-      "u": 0.192962,
-      "q": "Konsens für das nächste Geschäftsjahr: +12,0 % (38 Analysten). Upside und Downside aus der höchsten (+6,5 %) und der niedrigsten Schätzung (−17,3 %) gegenüber dem Mittel."
+      "d": -0.070547,
+      "b": 0.1268,
+      "u": 0.196768,
+      "q": "Konsens für das nächste Geschäftsjahr: +12,7 % (38 Analysten). Upside und Downside aus der höchsten (+6,2 %) und der niedrigsten Schätzung (−17,5 %) gegenüber dem Mittel."
      },
      "v": {
       "d": -0.130435,
@@ -390,14 +390,14 @@
      }
     },
     "bew": {
-     "kgv": 8.566732,
+     "kgv": 7.953881,
      "median": 11.1483
     },
     "analysten": 38,
-    "kurs": 234.789993,
+    "kurs": 218.600006,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": "2026-12-09",
     "f": [
      {
@@ -413,6 +413,202 @@
     ]
    }
   },
+  "crm": {
+   "symbol": "CRM",
+   "finnhub": "CRM",
+   "name": "Salesforce",
+   "typ": "aktie",
+   "waehrung": "USD",
+   "dez": 2,
+   "kurs": 180.22999572753906,
+   "kurs_datum": "2026-12-04",
+   "hoch": 264.4169921875,
+   "tief": 149.85635375976562,
+   "ziel": 254.5486,
+   "fwd_kgv": 11.241533,
+   "kgv_median": 16.2602,
+   "boersenwert_eur": 132430760760.71094,
+   "isin": "US79466L3024",
+   "sektor": "Technology",
+   "rendite_1w": -0.09071192360274616,
+   "rendite_ytd": -0.31499082057601413,
+   "technik": "Starker Verkauf",
+   "zahlen": true,
+   "zahlen_staerke": 66.0,
+   "zahlen_text": "Umsatz +13 % YoY, Gewinn +13 % YoY (Vorjahresquartal)",
+   "umsatz_yoy": 0.134,
+   "gewinn_yoy": 0.128,
+   "earnings": null,
+   "f": {
+    "momentum_12_1": -0.04056507,
+    "mittel_5j": 224.62929344,
+    "vol_1m": 0.47146007,
+    "vol_median_1j": 0.42252472,
+    "gd200": 197.36707214
+   },
+   "carry": null,
+   "py": {
+    "Large Cap": {
+     "e": true,
+     "s": 66.26
+    },
+    "Earnings Momentum": {
+     "e": true,
+     "s": 66.0
+    },
+    "Pullback": {
+     "e": true,
+     "s": 66.86
+    },
+    "Valuation Gap": {
+     "e": true,
+     "s": 85.39
+    },
+    "Preis-Momentum": {
+     "e": false,
+     "s": 36.48
+    },
+    "Profitabilität": {
+     "e": true,
+     "s": 60.08
+    },
+    "Solide Bilanz": {
+     "e": true,
+     "s": 80.38
+    },
+    "FCF-Rendite": {
+     "e": true,
+     "s": 100.0
+    },
+    "Gewinnrevisionen": {
+     "e": true,
+     "s": 57.05
+    },
+    "Niedrige Volatilität": {
+     "e": false,
+     "s": 15.91
+    }
+   },
+   "kz": {
+    "kurs": 180.22999573,
+    "abstand_hoch": 0.31838724,
+    "position_spanne": 0.26513157,
+    "momentum_12_1": -0.04056507,
+    "abweichung_mittel_5j": -0.19765587,
+    "mittel_5j": 224.62929344,
+    "vol_1m": 0.47146007,
+    "vol_median_1j": 0.42252472,
+    "vol_verhaeltnis": 1.11581655,
+    "gd200": 197.36707214,
+    "abstand_gd200": -0.08682845,
+    "rendite_3m": -0.30352557,
+    "kurs_3m": 258.77474976,
+    "saison": 0.04142862,
+    "saison_quote": 0.72727273,
+    "boersenwert_eur": 132430760760.71094,
+    "umsatzwachstum": 0.134,
+    "gewinnwachstum": 0.128,
+    "kursziel_abstand": 0.41235425,
+    "hoch": 264.41699219,
+    "tief": 149.85635376,
+    "vol_1j": 0.48636824,
+    "ziel": 254.5486,
+    "fwd_kgv": 11.241533,
+    "kgv_median": 16.2602,
+    "monat": "Januar",
+    "jahre": 11,
+    "ko_risiko": 0.00413223,
+    "kgv_rel": 0.69135269,
+    "roe": 0.19033001,
+    "schulden": 17176000000.0,
+    "cash": 7327000000.0,
+    "ebitda": 12548000000.0,
+    "nd_ebitda": 0.78490596,
+    "fcf_rendite": 0.11959785,
+    "eps_neu": 16.12104,
+    "eps_alt": 16.00824,
+    "eps_revision": 0.00704637
+   },
+   "sz": {
+    "m": "gewinn",
+    "anker": {
+     "bis": "2026-07-31",
+     "eps": 10.97,
+     "kgv": 16.429352,
+     "fin": "USD",
+     "umgerechnet": false,
+     "q": "Gewinn je Aktie laut Gewinn- und Verlustrechnung"
+    },
+    "quartale": [
+     {
+      "bis": "2025-10-31",
+      "eps": 2.19
+     },
+     {
+      "bis": "2026-01-31",
+      "eps": 2.07
+     },
+     {
+      "bis": "2026-04-30",
+      "eps": 2.42
+     },
+     {
+      "bis": "2026-07-31",
+      "eps": 4.29
+     }
+    ],
+    "prognose": [
+     "2026-10-31",
+     "2027-01-31",
+     "2027-04-30",
+     "2027-07-31"
+    ],
+    "konsens_q": {
+     "eps": 3.44661,
+     "n": 41
+    },
+    "t": {
+     "g": {
+      "d": -0.153056,
+      "b": -0.0661,
+      "u": 0.049701,
+      "q": "Konsens für das nächste Geschäftsjahr: −6,6 % (52 Analysten). Upside und Downside aus der höchsten (+12,4 %) und der niedrigsten Schätzung (−9,3 %) gegenüber dem Mittel."
+     },
+     "v": {
+      "d": -0.130435,
+      "b": 0.0,
+      "u": 0.15,
+      "q": "Basis: das KGV bleibt, wie es ist. Für Upside und Downside fehlt eine ausreichende KGV-Historie: pauschal +15 % / −13 %."
+     },
+     "div": {
+      "b": 0.009361,
+      "q": "Dividendenrendite der letzten zwölf Monate: 0,9 %, in allen Szenarien gleich."
+     }
+    },
+    "bew": {
+     "kgv": 11.241533,
+     "median": 16.2602
+    },
+    "analysten": 52,
+    "kurs": 180.229996,
+    "waehrung": "USD",
+    "dez": 2,
+    "stand": "2026-12-04",
+    "termin": "2027-02-24",
+    "f": [
+     {
+      "k": "kgv_kurz",
+      "t": "Die KGV-Historie ist zu kurz für eine eigene Spanne: die Bewertungsänderung ist pauschal ±15 %.",
+      "g": 2
+     },
+     {
+      "k": "konsens_q",
+      "t": "Fürs laufende Quartal rechnet die Basis −41 % unter dem Konsens (2,05 statt 3,45 USD): die Hochrechnung aus dem Vorjahresquartal trifft Sondereffekte nicht.",
+      "g": 1
+     }
+    ]
+   }
+  },
   "now": {
    "symbol": "NOW",
    "finnhub": "NOW",
@@ -420,18 +616,18 @@
    "typ": "aktie",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 92.80000305175781,
-   "kurs_datum": "2026-11-27",
+   "kurs": 84.45999908447266,
+   "kurs_datum": "2026-12-04",
    "hoch": 173.4980010986328,
    "tief": 83.0,
-   "ziel": 154.88391,
-   "fwd_kgv": 19.312452,
+   "ziel": 153.36217,
+   "fwd_kgv": 17.576828,
    "kgv_median": 26.3852,
-   "boersenwert_eur": 88208664526.07227,
+   "boersenwert_eur": 80921224776.5039,
    "isin": "US81762P1021",
    "sektor": "Technology",
-   "rendite_1w": 0.04422189922039732,
-   "rendite_ytd": -0.3942163223918418,
+   "rendite_1w": -0.08987072945066221,
+   "rendite_ytd": -0.44865854338779176,
    "technik": "Verkaufen",
    "zahlen": false,
    "zahlen_staerke": 0.0,
@@ -440,17 +636,17 @@
    "gewinn_yoy": -0.442,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.09046293,
-    "mittel_5j": 133.58853018,
-    "vol_1m": 1.01201739,
+    "momentum_12_1": -0.34680036,
+    "mittel_5j": 133.42177303,
+    "vol_1m": 0.42658183,
     "vol_median_1j": 0.60329025,
-    "gd200": 113.03020023
+    "gd200": 112.59045021
    },
    "carry": null,
    "py": {
     "Large Cap": {
      "e": true,
-     "s": 59.47
+     "s": 58.04
     },
     "Earnings Momentum": {
      "e": false,
@@ -458,7 +654,7 @@
     },
     "Pullback": {
      "e": true,
-     "s": 86.46
+     "s": 97.98
     },
     "Valuation Gap": {
      "e": true,
@@ -466,7 +662,7 @@
     },
     "Preis-Momentum": {
      "e": false,
-     "s": 19.85
+     "s": 0.0
     },
     "Profitabilität": {
      "e": false,
@@ -478,11 +674,11 @@
     },
     "FCF-Rendite": {
      "e": true,
-     "s": 79.74
+     "s": 85.64
     },
     "Gewinnrevisionen": {
      "e": false,
-     "s": 9.98
+     "s": 7.27
     },
     "Niedrige Volatilität": {
      "e": false,
@@ -490,51 +686,51 @@
     }
    },
    "kz": {
-    "kurs": 92.80000305,
-    "abstand_hoch": 0.4651235,
-    "position_spanne": 0.10828972,
-    "momentum_12_1": -0.09046293,
-    "abweichung_mittel_5j": -0.30532956,
-    "mittel_5j": 133.58853018,
-    "vol_1m": 1.01201739,
+    "kurs": 84.45999908,
+    "abstand_hoch": 0.51319324,
+    "position_spanne": 0.01613294,
+    "momentum_12_1": -0.34680036,
+    "abweichung_mittel_5j": -0.36696989,
+    "mittel_5j": 133.42177303,
+    "vol_1m": 0.42658183,
     "vol_median_1j": 0.60329025,
-    "vol_verhaeltnis": 1.67749666,
-    "gd200": 113.03020023,
-    "abstand_gd200": -0.17898046,
-    "rendite_3m": -0.35871744,
-    "kurs_3m": 144.71000671,
-    "saison": -0.01315966,
-    "saison_quote": 0.45454545,
-    "boersenwert_eur": 88208664526.07227,
+    "vol_verhaeltnis": 0.70709219,
+    "gd200": 112.59045021,
+    "abstand_gd200": -0.24984758,
+    "rendite_3m": -0.40209541,
+    "kurs_3m": 141.25999451,
+    "saison": 0.03476675,
+    "saison_quote": 0.54545455,
+    "boersenwert_eur": 80921224776.5039,
     "umsatzwachstum": 0.205,
     "gewinnwachstum": -0.442,
-    "kursziel_abstand": 0.6690076,
+    "kursziel_abstand": 0.81579649,
     "hoch": 173.4980011,
     "tief": 83.0,
-    "vol_1j": 0.64989803,
-    "ziel": 154.88391,
-    "fwd_kgv": 19.312452,
+    "vol_1j": 0.65123355,
+    "ziel": 153.36217,
+    "fwd_kgv": 17.576828,
     "kgv_median": 26.3852,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.08677686,
-    "kgv_rel": 0.7319426,
+    "kgv_rel": 0.66616239,
     "roe": 0.11846,
     "schulden": 2403000000.0,
     "cash": 3726000000.0,
     "ebitda": 3022000000.0,
     "nd_ebitda": -0.43778954,
-    "fcf_rendite": 0.05974178,
-    "eps_neu": 4.80519,
+    "fcf_rendite": 0.06564098,
+    "eps_neu": 4.79163,
     "eps_alt": 5.00551,
-    "eps_revision": -0.0400199
+    "eps_revision": -0.04272891
    },
    "sz": {
     "m": "gewinn",
     "anker": {
      "bis": "2026-09-30",
      "eps": 3.79,
-     "kgv": 24.485489,
+     "kgv": 22.28496,
      "fin": "USD",
      "umgerechnet": false,
      "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
@@ -564,15 +760,15 @@
      "2027-09-30"
     ],
     "konsens_q": {
-     "eps": 1.07213,
+     "eps": 1.06634,
      "n": 38
     },
     "t": {
      "g": {
-      "d": 0.07941,
-      "b": 0.2147,
-      "u": 0.365062,
-      "q": "Konsens für das nächste Geschäftsjahr: +21,5 % (45 Analysten). Upside und Downside aus der höchsten (+12,4 %) und der niedrigsten Schätzung (−11,1 %) gegenüber dem Mittel."
+      "d": 0.080771,
+      "b": 0.2128,
+      "u": 0.366783,
+      "q": "Konsens für das nächste Geschäftsjahr: +21,3 % (45 Analysten). Upside und Downside aus der höchsten (+12,7 %) und der niedrigsten Schätzung (−10,9 %) gegenüber dem Mittel."
      },
      "v": {
       "d": -0.130435,
@@ -586,24 +782,19 @@
      }
     },
     "bew": {
-     "kgv": 19.312452,
+     "kgv": 17.576828,
      "median": 26.3852
     },
     "analysten": 45,
-    "kurs": 92.800003,
+    "kurs": 84.459999,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": "2027-01-27",
     "f": [
      {
       "k": "kgv_kurz",
       "t": "Die KGV-Historie ist zu kurz für eine eigene Spanne: die Bewertungsänderung ist pauschal ±15 %.",
-      "g": 2
-     },
-     {
-      "k": "vol",
-      "t": "Die Kurse schwanken gerade 1,7-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
      }
     ]
@@ -616,18 +807,18 @@
    "typ": "aktie",
    "waehrung": "HKD",
    "dez": 2,
-   "kurs": 25.34000015258789,
-   "kurs_datum": "2026-11-30",
+   "kurs": 25.15999984741211,
+   "kurs_datum": "2026-12-07",
    "hoch": 44.84257125854492,
    "tief": 22.600000381469727,
-   "ziel": 47.73405,
-   "fwd_kgv": 6.4816327,
+   "ziel": 47.075916,
+   "fwd_kgv": 6.4355907,
    "kgv_median": null,
-   "boersenwert_eur": 78802172639.02881,
+   "boersenwert_eur": 78811078730.73438,
    "isin": "CNE100000502",
    "sektor": "Basic Materials",
-   "rendite_1w": 0.05495419107694355,
-   "rendite_ytd": -0.2688400785762064,
+   "rendite_1w": -0.004746868511629088,
+   "rendite_ytd": -0.27403380423508894,
    "technik": "Verkaufen",
    "zahlen": false,
    "zahlen_staerke": 44.00000000000001,
@@ -636,11 +827,11 @@
    "gewinn_yoy": 0.254,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.07885375,
-    "mittel_5j": 17.54957696,
-    "vol_1m": 0.58893998,
-    "vol_median_1j": 0.48993882,
-    "gd200": 33.44928423
+    "momentum_12_1": -0.03139543,
+    "mittel_5j": 17.60881599,
+    "vol_1m": 0.49935751,
+    "vol_median_1j": 0.49093535,
+    "gd200": 33.05048395
    },
    "carry": null,
    "py": {
@@ -654,7 +845,7 @@
     },
     "Pullback": {
      "e": true,
-     "s": 84.6
+     "s": 85.61
     },
     "Valuation Gap": {
      "e": true,
@@ -662,7 +853,7 @@
     },
     "Preis-Momentum": {
      "e": false,
-     "s": 23.72
+     "s": 39.53
     },
     "Profitabilität": {
      "e": true,
@@ -682,36 +873,36 @@
     },
     "Niedrige Volatilität": {
      "e": false,
-     "s": 12.6
+     "s": 12.36
     }
    },
    "kz": {
-    "kurs": 25.34000015,
-    "abstand_hoch": 0.43491197,
-    "position_spanne": 0.12318719,
-    "momentum_12_1": -0.07885375,
-    "abweichung_mittel_5j": 0.44390946,
-    "mittel_5j": 17.54957696,
-    "vol_1m": 0.58893998,
-    "vol_median_1j": 0.48993882,
-    "vol_verhaeltnis": 1.20206842,
-    "gd200": 33.44928423,
-    "abstand_gd200": -0.2424352,
-    "rendite_3m": -0.30802838,
-    "kurs_3m": 36.61999893,
-    "saison": 0.05844281,
-    "saison_quote": 0.72727273,
-    "boersenwert_eur": 78802172639.02881,
+    "kurs": 25.15999985,
+    "abstand_hoch": 0.43892602,
+    "position_spanne": 0.11509459,
+    "momentum_12_1": -0.03139543,
+    "abweichung_mittel_5j": 0.42882973,
+    "mittel_5j": 17.60881599,
+    "vol_1m": 0.49935751,
+    "vol_median_1j": 0.49093535,
+    "vol_verhaeltnis": 1.01715532,
+    "gd200": 33.05048395,
+    "abstand_gd200": -0.23874035,
+    "rendite_3m": -0.29955453,
+    "kurs_3m": 35.91999817,
+    "saison": 0.04509715,
+    "saison_quote": 0.54545455,
+    "boersenwert_eur": 78811078730.73438,
     "umsatzwachstum": 0.032,
     "gewinnwachstum": 0.254,
-    "kursziel_abstand": 0.88374308,
+    "kursziel_abstand": 0.87106186,
     "hoch": 44.84257126,
     "tief": 22.60000038,
-    "vol_1j": 0.49958889,
-    "ziel": 47.73405,
-    "fwd_kgv": 6.4816327,
+    "vol_1j": 0.50054591,
+    "ziel": 47.075916,
+    "fwd_kgv": 6.4355907,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.01652893,
     "kgv_rel": null,
@@ -720,234 +911,38 @@
     "cash": 65576737700.0,
     "ebitda": 100679854537.0,
     "nd_ebitda": 0.98248084,
-    "fcf_rendite": 0.09238751,
+    "fcf_rendite": 0.09288037,
     "eps_neu": 3.32729,
     "eps_alt": 3.2575,
     "eps_revision": 0.02142441
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.499589,
+    "sigma": 0.500546,
     "t": {
      "k": {
-      "d": -0.39322,
+      "d": -0.3938,
       "b": 0.0,
-      "u": 0.648044,
+      "u": 0.649622,
       "q": "Basis: ohne positive Gewinnbasis nimmt die Rechnung einen unveränderten Kurs an. Upside und Downside: eine Jahresschwankung (Volatilität 50 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 25.34,
+    "kurs": 25.16,
     "waehrung": "HKD",
     "dez": 2,
-    "stand": "2026-11-30",
-    "termin": null,
+    "stand": "2026-12-07",
+    "termin": "2027-03-25",
     "f": [
      {
       "k": "ohne_gewinn",
       "t": "Für diese Aktie fehlen berichtete Quartalsgewinne: die Szenarien rechnen nur mit der Kursschwankung.",
       "g": 3
-     }
-    ]
-   }
-  },
-  "crm": {
-   "symbol": "CRM",
-   "finnhub": "CRM",
-   "name": "Salesforce",
-   "typ": "aktie",
-   "waehrung": "USD",
-   "dez": 2,
-   "kurs": 198.2100067138672,
-   "kurs_datum": "2026-11-27",
-   "hoch": 264.4169921875,
-   "tief": 149.85635375976562,
-   "ziel": 282.3666,
-   "fwd_kgv": 12.363005,
-   "kgv_median": 16.2602,
-   "boersenwert_eur": 149391553538.01562,
-   "isin": "US79466L3024",
-   "sektor": "Technology",
-   "rendite_1w": 0.08128312341780908,
-   "rendite_ytd": -0.24665337888943828,
-   "technik": "Verkaufen",
-   "zahlen": true,
-   "zahlen_staerke": 61.6,
-   "zahlen_text": "Umsatz +11 % YoY, Gewinn +119 % YoY (Vorjahresquartal)",
-   "umsatz_yoy": 0.108,
-   "gewinn_yoy": 1.189,
-   "earnings": "2026-12-02",
-   "f": {
-    "momentum_12_1": 0.04289914,
-    "mittel_5j": 225.01967279,
-    "vol_1m": 0.47729274,
-    "vol_median_1j": 0.41617912,
-    "gd200": 197.2802697
-   },
-   "carry": null,
-   "py": {
-    "Large Cap": {
-     "e": true,
-     "s": 68.27
-    },
-    "Earnings Momentum": {
-     "e": true,
-     "s": 61.6
-    },
-    "Pullback": {
-     "e": false,
-     "s": 48.16
-    },
-    "Valuation Gap": {
-     "e": true,
-     "s": 87.43
-    },
-    "Preis-Momentum": {
-     "e": true,
-     "s": 58.58
-    },
-    "Profitabilität": {
-     "e": true,
-     "s": 60.95
-    },
-    "Solide Bilanz": {
-     "e": true,
-     "s": 80.38
-    },
-    "FCF-Rendite": {
-     "e": true,
-     "s": 100.0
-    },
-    "Gewinnrevisionen": {
-     "e": true,
-     "s": 63.65
-    },
-    "Niedrige Volatilität": {
-     "e": false,
-     "s": 16.24
-    }
-   },
-   "kz": {
-    "kurs": 198.21000671,
-    "abstand_hoch": 0.25038854,
-    "position_spanne": 0.42207912,
-    "momentum_12_1": 0.04289914,
-    "abweichung_mittel_5j": -0.11914365,
-    "mittel_5j": 225.01967279,
-    "vol_1m": 0.47729274,
-    "vol_median_1j": 0.41617912,
-    "vol_verhaeltnis": 1.14684452,
-    "gd200": 197.2802697,
-    "abstand_gd200": 0.00471277,
-    "rendite_3m": -0.22438002,
-    "kurs_3m": 255.55041504,
-    "saison": -0.02664353,
-    "saison_quote": 0.27272727,
-    "boersenwert_eur": 149391553538.01562,
-    "umsatzwachstum": 0.108,
-    "gewinnwachstum": 1.189,
-    "kursziel_abstand": 0.42458297,
-    "hoch": 264.41699219,
-    "tief": 149.85635376,
-    "vol_1j": 0.48503874,
-    "ziel": 282.3666,
-    "fwd_kgv": 12.363005,
-    "kgv_median": 16.2602,
-    "monat": "Dezember",
-    "jahre": 11,
-    "ko_risiko": 0.00413223,
-    "kgv_rel": 0.76032306,
-    "roe": 0.19381,
-    "schulden": 17176000000.0,
-    "cash": 7327000000.0,
-    "ebitda": 12548000000.0,
-    "nd_ebitda": 0.78490596,
-    "fcf_rendite": 0.10869992,
-    "eps_neu": 16.03378,
-    "eps_alt": 15.8178,
-    "eps_revision": 0.01365424
-   },
-   "sz": {
-    "m": "gewinn",
-    "anker": {
-     "bis": "2026-07-31",
-     "eps": 16.84,
-     "kgv": 11.77019,
-     "fin": "USD",
-     "umgerechnet": false,
-     "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
-    },
-    "quartale": [
-     {
-      "bis": "2025-10-31",
-      "eps": 3.25
-     },
-     {
-      "bis": "2026-01-31",
-      "eps": 3.81
-     },
-     {
-      "bis": "2026-04-30",
-      "eps": 3.88
-     },
-     {
-      "bis": "2026-07-31",
-      "eps": 5.9
-     }
-    ],
-    "prognose": [
-     "2026-10-31",
-     "2027-01-31",
-     "2027-04-30",
-     "2027-07-31"
-    ],
-    "konsens_q": {
-     "eps": 3.44637,
-     "n": 41
-    },
-    "t": {
-     "g": {
-      "d": -0.116732,
-      "b": -0.0431,
-      "u": 0.081406,
-      "q": "Konsens für das nächste Geschäftsjahr: −4,3 % (52 Analysten). Upside und Downside aus der höchsten (+13,0 %) und der niedrigsten Schätzung (−7,7 %) gegenüber dem Mittel."
-     },
-     "v": {
-      "d": -0.130435,
-      "b": 0.0,
-      "u": 0.15,
-      "q": "Basis: das KGV bleibt, wie es ist. Für Upside und Downside fehlt eine ausreichende KGV-Historie: pauschal +15 % / −13 %."
-     },
-     "div": {
-      "b": 0.008681,
-      "q": "Dividendenrendite der letzten zwölf Monate: 0,9 %, in allen Szenarien gleich."
-     }
-    },
-    "bew": {
-     "kgv": 12.363005,
-     "median": 16.2602
-    },
-    "analysten": 52,
-    "kurs": 198.210007,
-    "waehrung": "USD",
-    "dez": 2,
-    "stand": "2026-11-27",
-    "termin": "2026-12-02",
-    "f": [
-     {
-      "k": "kgv_kurz",
-      "t": "Die KGV-Historie ist zu kurz für eine eigene Spanne: die Bewertungsänderung ist pauschal ±15 %.",
-      "g": 2
-     },
-     {
-      "k": "zahlen",
-      "t": "Quartalszahlen am 02.12.2026: danach setzt die Rechnung auf die neuen Ist-Zahlen auf, bis dahin ist der Gewinn die unsicherste Annahme.",
-      "g": 2
      }
     ]
    }
@@ -959,18 +954,18 @@
    "typ": "aktie",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 492.8500061035156,
-   "kurs_datum": "2026-11-27",
+   "kurs": 450.0,
+   "kurs_datum": "2026-12-04",
    "hoch": 554.7283935546875,
    "tief": 351.488037109375,
-   "ziel": 637.3617,
-   "fwd_kgv": 20.342325,
+   "ziel": 636.17645,
+   "fwd_kgv": 18.573696,
    "kgv_median": 25.9067,
-   "boersenwert_eur": 3351827911822.0,
+   "boersenwert_eur": 3084804110868.5,
    "isin": "US5949181045",
    "sektor": "Technology",
-   "rendite_1w": -0.010937149955776104,
-   "rendite_ytd": 0.02753166413373953,
+   "rendite_1w": -0.08694330034058195,
+   "rendite_ytd": -0.06180538964350368,
    "technik": "Verkaufen",
    "zahlen": true,
    "zahlen_staerke": 77.6,
@@ -979,11 +974,11 @@
    "gewinn_yoy": 0.323,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.12031459,
-    "mittel_5j": 373.48434568,
-    "vol_1m": 0.37970249,
-    "vol_median_1j": 0.28918505,
-    "gd200": 443.6881636
+    "momentum_12_1": 0.17079957,
+    "mittel_5j": 374.06867138,
+    "vol_1m": 0.27128095,
+    "vol_median_1j": 0.3002277,
+    "gd200": 445.5569252
    },
    "carry": null,
    "py": {
@@ -997,15 +992,15 @@
     },
     "Pullback": {
      "e": false,
-     "s": 25.37
+     "s": 42.94
     },
     "Valuation Gap": {
      "e": true,
-     "s": 65.54
+     "s": 85.62
     },
     "Preis-Momentum": {
      "e": true,
-     "s": 74.06
+     "s": 84.16
     },
     "Profitabilität": {
      "e": true,
@@ -1017,63 +1012,63 @@
     },
     "FCF-Rendite": {
      "e": false,
-     "s": 1.36
+     "s": 1.49
     },
     "Gewinnrevisionen": {
      "e": true,
-     "s": 77.77
+     "s": 79.28
     },
     "Niedrige Volatilität": {
      "e": true,
-     "s": 53.24
+     "s": 52.52
     }
    },
    "kz": {
-    "kurs": 492.8500061,
-    "abstand_hoch": 0.11154718,
-    "position_spanne": 0.69554084,
-    "momentum_12_1": 0.12031459,
-    "abweichung_mittel_5j": 0.31960017,
-    "mittel_5j": 373.48434568,
-    "vol_1m": 0.37970249,
-    "vol_median_1j": 0.28918505,
-    "vol_verhaeltnis": 1.31300871,
-    "gd200": 443.6881636,
-    "abstand_gd200": 0.11080269,
-    "rendite_3m": -0.03841635,
-    "kurs_3m": 512.53991699,
-    "saison": -0.00063586,
-    "saison_quote": 0.54545455,
-    "boersenwert_eur": 3351827911822.0,
+    "kurs": 450.0,
+    "abstand_hoch": 0.1887922,
+    "position_spanne": 0.4847067,
+    "momentum_12_1": 0.17079957,
+    "abweichung_mittel_5j": 0.20298767,
+    "mittel_5j": 374.06867138,
+    "vol_1m": 0.27128095,
+    "vol_median_1j": 0.3002277,
+    "vol_verhaeltnis": 0.90358401,
+    "gd200": 445.5569252,
+    "abstand_gd200": 0.00997196,
+    "rendite_3m": -0.09772007,
+    "kurs_3m": 498.73657227,
+    "saison": 0.01675246,
+    "saison_quote": 0.63636364,
+    "boersenwert_eur": 3084804110868.5,
     "umsatzwachstum": 0.188,
     "gewinnwachstum": 0.323,
-    "kursziel_abstand": 0.29321638,
+    "kursziel_abstand": 0.41372544,
     "hoch": 554.72839355,
     "tief": 351.48803711,
-    "vol_1j": 0.3402798,
-    "ziel": 637.3617,
-    "fwd_kgv": 20.342325,
+    "vol_1j": 0.3424459,
+    "ziel": 636.17645,
+    "fwd_kgv": 18.573696,
     "kgv_median": 25.9067,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
-    "kgv_rel": 0.78521483,
+    "kgv_rel": 0.71694565,
     "roe": 0.34221,
     "schulden": 56826000000.0,
     "cash": 20935000000.0,
     "ebitda": 207519000000.0,
     "nd_ebitda": 0.17295284,
-    "fcf_rendite": 0.00081807,
-    "eps_neu": 24.22781,
+    "fcf_rendite": 0.00089597,
+    "eps_neu": 24.26357,
     "eps_alt": 23.57328,
-    "eps_revision": 0.02776576
+    "eps_revision": 0.02928273
    },
    "sz": {
     "m": "gewinn",
     "anker": {
      "bis": "2026-09-30",
      "eps": 18.04,
-     "kgv": 27.319845,
+     "kgv": 24.944568,
      "fin": "USD",
      "umgerechnet": false,
      "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
@@ -1103,15 +1098,15 @@
      "2027-09-30"
     ],
     "konsens_q": {
-     "eps": 4.85492,
+     "eps": 4.85284,
      "n": 24
     },
     "t": {
      "g": {
-      "d": 0.143402,
-      "b": 0.2097,
-      "u": 0.290696,
-      "q": "Konsens für das nächste Geschäftsjahr: +21,0 % (33 Analysten). Upside und Downside aus der höchsten (+6,7 %) und der niedrigsten Schätzung (−5,5 %) gegenüber dem Mittel."
+      "d": 0.140207,
+      "b": 0.2081,
+      "u": 0.309495,
+      "q": "Konsens für das nächste Geschäftsjahr: +20,8 % (33 Analysten). Upside und Downside aus der höchsten (+8,4 %) und der niedrigsten Schätzung (−5,6 %) gegenüber dem Mittel."
      },
      "v": {
       "d": -0.130435,
@@ -1120,19 +1115,19 @@
       "q": "Basis: das KGV bleibt, wie es ist. Für Upside und Downside fehlt eine ausreichende KGV-Historie: pauschal +15 % / −13 %."
      },
      "div": {
-      "b": 0.007573,
+      "b": 0.007942,
       "q": "Dividendenrendite der letzten zwölf Monate: 0,8 %, in allen Szenarien gleich."
      }
     },
     "bew": {
-     "kgv": 20.342325,
+     "kgv": 18.573696,
      "median": 25.9067
     },
     "analysten": 33,
-    "kurs": 492.850006,
+    "kurs": 450.0,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": "2027-01-27",
     "f": [
      {
@@ -1150,18 +1145,18 @@
    "typ": "aktie",
    "waehrung": "EUR",
    "dez": 2,
-   "kurs": 195.63999938964844,
-   "kurs_datum": "2026-11-27",
+   "kurs": 191.05999755859375,
+   "kurs_datum": "2026-12-04",
    "hoch": 215.75,
    "tief": 128.32000732421875,
    "ziel": 243.54222,
-   "fwd_kgv": 23.054308,
-   "kgv_median": 22.1239,
-   "boersenwert_eur": 225808531456.0,
+   "fwd_kgv": 22.514599,
+   "kgv_median": null,
+   "boersenwert_eur": 220522266624.0,
    "isin": "DE0007164600",
    "sektor": "Technology",
-   "rendite_1w": 0.06511327956648016,
-   "rendite_ytd": -0.045066311906828194,
+   "rendite_1w": -0.02341035496495214,
+   "rendite_ytd": -0.06742164851308019,
    "technik": "Neutral",
    "zahlen": true,
    "zahlen_staerke": 66.4,
@@ -1170,17 +1165,17 @@
    "gewinn_yoy": 0.134,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.01867891,
-    "mittel_5j": 159.02078164,
-    "vol_1m": 0.35023192,
+    "momentum_12_1": 0.02889448,
+    "mittel_5j": 159.32590524,
+    "vol_1m": 0.33377782,
     "vol_median_1j": 0.35257439,
-    "gd200": 167.0339537
+    "gd200": 167.5884169
    },
    "carry": null,
    "py": {
     "Large Cap": {
      "e": true,
-     "s": 75.16
+     "s": 74.77
     },
     "Earnings Momentum": {
      "e": true,
@@ -1188,15 +1183,15 @@
     },
     "Pullback": {
      "e": false,
-     "s": 19.17
+     "s": 23.53
     },
     "Valuation Gap": {
      "e": true,
-     "s": 57.47
+     "s": 62.45
     },
     "Preis-Momentum": {
      "e": true,
-     "s": 53.74
+     "s": 55.78
     },
     "Profitabilität": {
      "e": true,
@@ -1208,63 +1203,63 @@
     },
     "FCF-Rendite": {
      "e": true,
-     "s": 64.46
+     "s": 65.52
     },
     "Gewinnrevisionen": {
      "e": true,
-     "s": 60.25
+     "s": 59.1
     },
     "Niedrige Volatilität": {
      "e": false,
-     "s": 33.48
+     "s": 33.28
     }
    },
    "kz": {
-    "kurs": 195.63999939,
-    "abstand_hoch": 0.09320974,
-    "position_spanne": 0.76998739,
-    "momentum_12_1": 0.01867891,
-    "abweichung_mittel_5j": 0.23027945,
-    "mittel_5j": 159.02078164,
-    "vol_1m": 0.35023192,
+    "kurs": 191.05999756,
+    "abstand_hoch": 0.11443802,
+    "position_spanne": 0.7176026,
+    "momentum_12_1": 0.02889448,
+    "abweichung_mittel_5j": 0.19917723,
+    "mittel_5j": 159.32590524,
+    "vol_1m": 0.33377782,
     "vol_median_1j": 0.35257439,
-    "vol_verhaeltnis": 0.99335608,
-    "gd200": 167.0339537,
-    "abstand_gd200": 0.17125887,
-    "rendite_3m": 0.06176058,
-    "kurs_3m": 184.25999451,
-    "saison": 0.00341949,
-    "saison_quote": 0.36363636,
-    "boersenwert_eur": 225808531456.0,
+    "vol_verhaeltnis": 0.94668766,
+    "gd200": 167.5884169,
+    "abstand_gd200": 0.14005491,
+    "rendite_3m": 0.05151349,
+    "kurs_3m": 181.69999695,
+    "saison": 0.00929422,
+    "saison_quote": 0.45454545,
+    "boersenwert_eur": 220522266624.0,
     "umsatzwachstum": 0.132,
     "gewinnwachstum": 0.134,
-    "kursziel_abstand": 0.24484881,
+    "kursziel_abstand": 0.27468975,
     "hoch": 215.75,
     "tief": 128.32000732,
-    "vol_1j": 0.41608799,
+    "vol_1j": 0.41688715,
     "ziel": 243.54222,
-    "fwd_kgv": 23.054308,
-    "kgv_median": 22.1239,
-    "monat": "Dezember",
+    "fwd_kgv": 22.514599,
+    "kgv_median": null,
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
-    "kgv_rel": 1.04205443,
+    "kgv_rel": null,
     "roe": 0.18178,
     "schulden": 7476000000.0,
     "cash": 8220000000.0,
     "ebitda": 12073000000.0,
     "nd_ebitda": -0.06162511,
-    "fcf_rendite": 0.04445691,
-    "eps_neu": 8.45121,
+    "fcf_rendite": 0.04552261,
+    "eps_neu": 8.44163,
     "eps_alt": 8.36549,
-    "eps_revision": 0.01024686
+    "eps_revision": 0.00910168
    },
    "sz": {
     "m": "gewinn",
     "anker": {
      "bis": "2026-09-30",
      "eps": 6.82,
-     "kgv": 28.686217,
+     "kgv": 28.014662,
      "fin": "EUR",
      "umgerechnet": false,
      "q": "berichteter Gewinn je Aktie, bereinigt wie in den Analystenschätzungen"
@@ -1294,15 +1289,15 @@
      "2027-09-30"
     ],
     "konsens_q": {
-     "eps": 1.98039,
+     "eps": 1.98439,
      "n": 10
     },
     "t": {
      "g": {
-      "d": 0.067135,
-      "b": 0.1789,
-      "u": 0.344069,
-      "q": "Konsens für das nächste Geschäftsjahr: +17,9 % (24 Analysten). Upside und Downside aus der höchsten (+14,0 %) und der niedrigsten Schätzung (−9,5 %) gegenüber dem Mittel."
+      "d": 0.06744,
+      "b": 0.1779,
+      "u": 0.344453,
+      "q": "Konsens für das nächste Geschäftsjahr: +17,8 % (24 Analysten). Upside und Downside aus der höchsten (+14,1 %) und der niedrigsten Schätzung (−9,4 %) gegenüber dem Mittel."
      },
      "v": {
       "d": -0.130435,
@@ -1311,19 +1306,16 @@
       "q": "Basis: das KGV bleibt, wie es ist. Für Upside und Downside fehlt eine ausreichende KGV-Historie: pauschal +15 % / −13 %."
      },
      "div": {
-      "b": 0.012877,
+      "b": 0.013439,
       "q": "Dividendenrendite der letzten zwölf Monate: 1,3 %, in allen Szenarien gleich."
      }
     },
-    "bew": {
-     "kgv": 23.054308,
-     "median": 22.1239
-    },
+    "bew": null,
     "analysten": 24,
-    "kurs": 195.639999,
+    "kurs": 191.059998,
     "waehrung": "EUR",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": "2027-01-28",
     "f": [
      {
@@ -1341,8 +1333,8 @@
    "typ": "etf",
    "waehrung": "EUR",
    "dez": 2,
-   "kurs": 106.08000183105469,
-   "kurs_datum": "2026-11-27",
+   "kurs": 108.26000213623047,
+   "kurs_datum": "2026-12-04",
    "hoch": 111.13999938964844,
    "tief": 90.19000244140625,
    "ziel": null,
@@ -1351,9 +1343,9 @@
    "boersenwert_eur": null,
    "isin": "IE00B6R52259",
    "sektor": null,
-   "rendite_1w": 0.03959232535554191,
-   "rendite_ytd": 0.13942001686006078,
-   "technik": "Verkaufen",
+   "rendite_1w": 0.020550530425590408,
+   "rendite_ytd": 0.16283570258407032,
+   "technik": "Kaufen",
    "zahlen": null,
    "zahlen_staerke": null,
    "zahlen_text": null,
@@ -1361,46 +1353,46 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.19038339,
-    "mittel_5j": 77.54719052,
-    "vol_1m": 0.28299646,
+    "momentum_12_1": 0.14890857,
+    "mittel_5j": 77.71954767,
+    "vol_1m": 0.27139606,
     "vol_median_1j": 0.10839095,
-    "gd200": 103.41125004
+    "gd200": 103.74330006
    },
    "carry": null,
    "py": {},
    "kz": {},
    "sz": {
     "m": "kurs",
-    "sigma": 0.133616,
+    "sigma": 0.135049,
     "t": {
      "k": {
-      "d": -0.037581,
+      "d": -0.038959,
       "b": 0.1,
-      "u": 0.257249,
-      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+11,4 % pro Jahr), gedeckelt auf +10 %. Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 13 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+      "u": 0.259052,
+      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+11,8 % pro Jahr), gedeckelt auf +10 %. Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 14 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 106.080002,
+    "kurs": 108.260002,
     "waehrung": "EUR",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": null,
     "f": [
      {
       "k": "vol",
-      "t": "Die Kurse schwanken gerade 2,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "t": "Die Kurse schwanken gerade 2,5-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
      },
      {
       "k": "cagr",
-      "t": "Die Durchschnittsrendite der Vergangenheit (+11,4 %) ist für die Basis auf +10 % gedeckelt.",
+      "t": "Die Durchschnittsrendite der Vergangenheit (+11,8 %) ist für die Basis auf +10 % gedeckelt.",
       "g": 1
      }
     ]
@@ -1413,8 +1405,8 @@
    "typ": "forex",
    "waehrung": "JPY",
    "dez": 2,
-   "kurs": 174.29100036621094,
-   "kurs_datum": "2026-11-30",
+   "kurs": 174.01699829101562,
+   "kurs_datum": "2026-12-04",
    "hoch": 187.55799865722656,
    "tief": 173.44400024414062,
    "ziel": null,
@@ -1423,8 +1415,8 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": -0.00047594570911180245,
-   "rendite_ytd": -0.051322669234936,
+   "rendite_1w": -0.004046385936525176,
+   "rendite_ytd": -0.052814080476906056,
    "technik": "Starker Verkauf",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -1433,11 +1425,11 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.02711285,
-    "mittel_5j": 161.08311347,
-    "vol_1m": 0.05720879,
+    "momentum_12_1": -0.02761245,
+    "mittel_5j": 161.22695075,
+    "vol_1m": 0.05338748,
     "vol_median_1j": 0.05918404,
-    "gd200": 182.50728485
+    "gd200": 182.31795975
    },
    "carry": {
     "basis": "EUR",
@@ -1453,7 +1445,7 @@
     },
     "Momentum": {
      "e": false,
-     "s": 40.96
+     "s": 40.8
     },
     "Value": {
      "e": false,
@@ -1461,11 +1453,11 @@
     },
     "Vol-Regime": {
      "e": true,
-     "s": 54.17
+     "s": 62.24
     },
     "Carry-to-Risk": {
      "e": true,
-     "s": 74.56
+     "s": 74.51
     },
     "Trend": {
      "e": false,
@@ -1473,7 +1465,7 @@
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 0.0
+     "s": 27.27
     },
     "Zinstrend": {
      "e": true,
@@ -1485,36 +1477,36 @@
     },
     "Volatilitätsniveau": {
      "e": true,
-     "s": 86.38
+     "s": 86.25
     }
    },
    "kz": {
-    "kurs": 174.29100037,
-    "abstand_hoch": 0.07073544,
-    "position_spanne": 0.06001135,
-    "momentum_12_1": -0.02711285,
-    "abweichung_mittel_5j": 0.08199424,
-    "mittel_5j": 161.08311347,
-    "vol_1m": 0.05720879,
+    "kurs": 174.01699829,
+    "abstand_hoch": 0.07219634,
+    "position_spanne": 0.04059785,
+    "momentum_12_1": -0.02761245,
+    "abweichung_mittel_5j": 0.07932946,
+    "mittel_5j": 161.22695075,
+    "vol_1m": 0.05338748,
     "vol_median_1j": 0.05918404,
-    "vol_verhaeltnis": 0.96662541,
-    "gd200": 182.50728485,
-    "abstand_gd200": -0.04501894,
-    "rendite_3m": -0.06133667,
-    "kurs_3m": 185.67999268,
-    "saison": 0.00656546,
-    "saison_quote": 0.72727273,
+    "vol_verhaeltnis": 0.90205872,
+    "gd200": 182.31795975,
+    "abstand_gd200": -0.04553014,
+    "rendite_3m": -0.02727829,
+    "kurs_3m": 178.89700317,
+    "saison": -0.00587078,
+    "saison_quote": 0.18181818,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 187.55799866,
     "tief": 173.44400024,
-    "vol_1j": 0.0636155,
+    "vol_1j": 0.06374611,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
@@ -1523,7 +1515,7 @@
     "zins_basis": 0.025,
     "zins_gegen": 0.0125,
     "zinsdifferenz": 0.0125,
-    "carry_risk": 0.19649301,
+    "carry_risk": 0.19609039,
     "zinsdifferenz_3m": 0.0125,
     "zins_trend": 0.0,
     "inflation_basis": 0.04028436,
@@ -1534,12 +1526,12 @@
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.063615,
+    "sigma": 0.063746,
     "t": {
      "k": {
-      "d": -0.061634,
+      "d": -0.061757,
       "b": 0.0,
-      "u": 0.065683,
+      "u": 0.065822,
       "q": "Basis: Wechselkurse folgen keinem verlässlichen Trend, die Basis nimmt den heutigen Kurs an. Upside und Downside: eine Jahresschwankung (Volatilität 6 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
@@ -1549,15 +1541,15 @@
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 174.291,
+    "kurs": 174.016998,
     "waehrung": "JPY",
     "dez": 2,
-    "stand": "2026-11-30",
+    "stand": "2026-12-04",
     "termin": null,
     "f": []
    }
@@ -1569,18 +1561,18 @@
    "typ": "forex",
    "waehrung": "USD",
    "dez": 4,
-   "kurs": 1.307924747467041,
-   "kurs_datum": "2026-11-30",
+   "kurs": 1.2992243766784668,
+   "kurs_datum": "2026-12-07",
    "hoch": 1.382533073425293,
-   "tief": 1.303475022315979,
+   "tief": 1.2965795993804932,
    "ziel": null,
    "fwd_kgv": null,
    "kgv_median": null,
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": -0.0011771027032577708,
-   "rendite_ytd": -0.02880702877480812,
+   "rendite_1w": -0.007960395181637048,
+   "rendite_ytd": -0.0352674455329437,
    "technik": "Starker Verkauf",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -1589,11 +1581,11 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.00389049,
-    "mittel_5j": 1.28180994,
-    "vol_1m": 0.05969042,
-    "vol_median_1j": 0.0594915,
-    "gd200": 1.33890194
+    "momentum_12_1": 0.00563804,
+    "mittel_5j": 1.28163449,
+    "vol_1m": 0.05800266,
+    "vol_median_1j": 0.05953092,
+    "gd200": 1.33770121
    },
    "carry": {
     "basis": "GBP",
@@ -1609,15 +1601,15 @@
     },
     "Momentum": {
      "e": true,
-     "s": 50.78
+     "s": 51.13
     },
     "Value": {
      "e": false,
-     "s": 14.81
+     "s": 18.14
     },
     "Vol-Regime": {
-     "e": false,
-     "s": 49.67
+     "e": true,
+     "s": 53.21
     },
     "Carry-to-Risk": {
      "e": true,
@@ -1625,15 +1617,15 @@
     },
     "Trend": {
      "e": false,
-     "s": 11.44
+     "s": 2.06
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 23.11
+     "s": 16.01
     },
     "Zinstrend": {
-     "e": false,
-     "s": 100.0
+     "e": true,
+     "s": 50.0
     },
     "Realzins-Vorsprung": {
      "e": false,
@@ -1641,36 +1633,36 @@
     },
     "Volatilitätsniveau": {
      "e": true,
-     "s": 86.36
+     "s": 86.52
     }
    },
    "kz": {
-    "kurs": 1.30792475,
-    "abstand_hoch": 0.05396495,
-    "position_spanne": 0.05628428,
-    "momentum_12_1": 0.00389049,
-    "abweichung_mittel_5j": 0.02037338,
-    "mittel_5j": 1.28180994,
-    "vol_1m": 0.05969042,
-    "vol_median_1j": 0.0594915,
-    "vol_verhaeltnis": 1.00334378,
-    "gd200": 1.33890194,
-    "abstand_gd200": -0.02313627,
-    "rendite_3m": -0.03226649,
-    "kurs_3m": 1.35153401,
-    "saison": 0.00299401,
-    "saison_quote": 0.63636364,
+    "kurs": 1.29922438,
+    "abstand_hoch": 0.06025801,
+    "position_spanne": 0.03076987,
+    "momentum_12_1": 0.00563804,
+    "abweichung_mittel_5j": 0.01372458,
+    "mittel_5j": 1.28163449,
+    "vol_1m": 0.05800266,
+    "vol_median_1j": 0.05953092,
+    "vol_verhaeltnis": 0.97432843,
+    "gd200": 1.33770121,
+    "abstand_gd200": -0.0287634,
+    "rendite_3m": -0.04078258,
+    "kurs_3m": 1.35446286,
+    "saison": 0.00980642,
+    "saison_quote": 0.54545455,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 1.38253307,
-    "tief": 1.30347502,
-    "vol_1j": 0.06363962,
+    "tief": 1.2965796,
+    "vol_1j": 0.06347599,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
@@ -1679,9 +1671,9 @@
     "zins_basis": 0.04,
     "zins_gegen": 0.03875,
     "zinsdifferenz": 0.00125,
-    "carry_risk": 0.01964185,
-    "zinsdifferenz_3m": NaN,
-    "zins_trend": NaN,
+    "carry_risk": 0.01969248,
+    "zinsdifferenz_3m": 0.00125,
+    "zins_trend": 0.0,
     "inflation_basis": 0.03648069,
     "inflation_gegen": NaN,
     "real_basis": 0.00351931,
@@ -1690,12 +1682,12 @@
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.06364,
+    "sigma": 0.063476,
     "t": {
      "k": {
-      "d": -0.061657,
+      "d": -0.061503,
       "b": 0.0,
-      "u": 0.065708,
+      "u": 0.065534,
       "q": "Basis: Wechselkurse folgen keinem verlässlichen Trend, die Basis nimmt den heutigen Kurs an. Upside und Downside: eine Jahresschwankung (Volatilität 6 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
@@ -1705,15 +1697,15 @@
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 1.307925,
+    "kurs": 1.299224,
     "waehrung": "USD",
     "dez": 4,
-    "stand": "2026-11-30",
+    "stand": "2026-12-07",
     "termin": null,
     "f": []
    }
@@ -1725,8 +1717,8 @@
    "typ": "forex",
    "waehrung": "CHF",
    "dez": 4,
-   "kurs": 0.9156200289726257,
-   "kurs_datum": "2026-11-30",
+   "kurs": 0.9221799969673157,
+   "kurs_datum": "2026-12-04",
    "hoch": 0.9467700123786926,
    "tief": 0.9001200199127197,
    "ziel": null,
@@ -1735,9 +1727,9 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": -0.007554805726552649,
-   "rendite_ytd": -0.015525879627665495,
-   "technik": "Starker Verkauf",
+   "rendite_1w": 0.007296572208765895,
+   "rendite_ytd": -0.00847260587120413,
+   "technik": "Neutral",
    "zahlen": null,
    "zahlen_staerke": null,
    "zahlen_text": null,
@@ -1745,11 +1737,11 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.01922294,
-    "mittel_5j": 0.95753793,
-    "vol_1m": 0.04674475,
-    "vol_median_1j": 0.0414915,
-    "gd200": 0.9239809
+    "momentum_12_1": -0.01836433,
+    "mittel_5j": 0.95716301,
+    "vol_1m": 0.04688765,
+    "vol_median_1j": 0.04188314,
+    "gd200": 0.92411865
    },
    "carry": {
     "basis": "EUR",
@@ -1765,15 +1757,15 @@
     },
     "Momentum": {
      "e": false,
-     "s": 43.59
+     "s": 43.88
     },
     "Value": {
      "e": false,
-     "s": 46.89
+     "s": 43.27
     },
     "Vol-Regime": {
      "e": false,
-     "s": 37.34
+     "s": 38.05
     },
     "Carry-to-Risk": {
      "e": true,
@@ -1781,11 +1773,11 @@
     },
     "Trend": {
      "e": false,
-     "s": 34.92
+     "s": 46.5
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 27.55
+     "s": 33.69
     },
     "Zinstrend": {
      "e": true,
@@ -1801,32 +1793,32 @@
     }
    },
    "kz": {
-    "kurs": 0.91562003,
-    "abstand_hoch": 0.03290132,
-    "position_spanne": 0.33226177,
-    "momentum_12_1": -0.01922294,
-    "abweichung_mittel_5j": -0.04377675,
-    "mittel_5j": 0.95753793,
-    "vol_1m": 0.04674475,
-    "vol_median_1j": 0.0414915,
-    "vol_verhaeltnis": 1.12661016,
-    "gd200": 0.9239809,
-    "abstand_gd200": -0.00904875,
-    "rendite_3m": -0.02694026,
-    "kurs_3m": 0.94097,
-    "saison": -0.00614077,
-    "saison_quote": 0.18181818,
+    "kurs": 0.92218,
+    "abstand_hoch": 0.02597253,
+    "position_spanne": 0.47288276,
+    "momentum_12_1": -0.01836433,
+    "abweichung_mittel_5j": -0.03654864,
+    "mittel_5j": 0.95716301,
+    "vol_1m": 0.04688765,
+    "vol_median_1j": 0.04188314,
+    "vol_verhaeltnis": 1.11948746,
+    "gd200": 0.92411865,
+    "abstand_gd200": -0.00209784,
+    "rendite_3m": -0.01957285,
+    "kurs_3m": 0.94059002,
+    "saison": 0.00234318,
+    "saison_quote": 0.63636364,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 0.94677001,
     "tief": 0.90012002,
-    "vol_1j": 0.04214468,
+    "vol_1j": 0.04231905,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
@@ -1835,7 +1827,7 @@
     "zins_basis": 0.025,
     "zins_gegen": 0.0,
     "zinsdifferenz": 0.025,
-    "carry_risk": 0.59319464,
+    "carry_risk": 0.59075046,
     "zinsdifferenz_3m": 0.0225,
     "zins_trend": 0.0025,
     "inflation_basis": 0.04028436,
@@ -1846,12 +1838,12 @@
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.042145,
+    "sigma": 0.042319,
     "t": {
      "k": {
-      "d": -0.041269,
+      "d": -0.041436,
       "b": 0.0,
-      "u": 0.043045,
+      "u": 0.043227,
       "q": "Basis: Wechselkurse folgen keinem verlässlichen Trend, die Basis nimmt den heutigen Kurs an. Upside und Downside: eine Jahresschwankung (Volatilität 4 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
@@ -1861,15 +1853,15 @@
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 0.91562,
+    "kurs": 0.92218,
     "waehrung": "CHF",
     "dez": 4,
-    "stand": "2026-11-30",
+    "stand": "2026-12-04",
     "termin": null,
     "f": []
    }
@@ -1881,18 +1873,18 @@
    "typ": "forex",
    "waehrung": "USD",
    "dez": 4,
-   "kurs": 1.0918222665786743,
-   "kurs_datum": "2026-11-30",
+   "kurs": 1.0833063125610352,
+   "kurs_datum": "2026-12-07",
    "hoch": 1.2017642259597778,
-   "tief": 1.090809941291809,
+   "tief": 1.0813149213790894,
    "ziel": null,
    "fwd_kgv": null,
    "kgv_median": null,
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": -0.004858541535716743,
-   "rendite_ytd": -0.07057537980969408,
+   "rendite_1w": -0.009164708968644741,
+   "rendite_ytd": -0.07782467080758204,
    "technik": "Starker Verkauf",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -1901,11 +1893,11 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.03939696,
-    "mittel_5j": 1.09860312,
-    "vol_1m": 0.05883838,
-    "vol_median_1j": 0.04576408,
-    "gd200": 1.14800135
+    "momentum_12_1": -0.04477824,
+    "mittel_5j": 1.09845035,
+    "vol_1m": 0.05560577,
+    "vol_median_1j": 0.04659353,
+    "gd200": 1.14565137
    },
    "carry": {
     "basis": "EUR",
@@ -1921,19 +1913,19 @@
     },
     "Momentum": {
      "e": false,
-     "s": 36.87
+     "s": 35.07
     },
     "Value": {
      "e": false,
-     "s": 28.09
+     "s": 31.89
     },
     "Vol-Regime": {
      "e": false,
-     "s": 21.43
+     "s": 30.66
     },
     "Carry-to-Risk": {
      "e": false,
-     "s": 9.19
+     "s": 8.97
     },
     "Trend": {
      "e": false,
@@ -1941,7 +1933,7 @@
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 1.32
+     "s": 0.0
     },
     "Zinstrend": {
      "e": true,
@@ -1953,36 +1945,36 @@
     },
     "Volatilitätsniveau": {
      "e": true,
-     "s": 93.84
+     "s": 94.15
     }
    },
    "kz": {
-    "kurs": 1.09182227,
-    "abstand_hoch": 0.0914838,
-    "position_spanne": 0.00912381,
-    "momentum_12_1": -0.03939696,
-    "abweichung_mittel_5j": -0.00617225,
-    "mittel_5j": 1.09860312,
-    "vol_1m": 0.05883838,
-    "vol_median_1j": 0.04576408,
-    "vol_verhaeltnis": 1.28568894,
-    "gd200": 1.14800135,
-    "abstand_gd200": -0.04893642,
-    "rendite_3m": -0.05841247,
-    "kurs_3m": 1.15955472,
-    "saison": 0.01132517,
-    "saison_quote": 0.81818182,
+    "kurs": 1.08330631,
+    "abstand_hoch": 0.09857001,
+    "position_spanne": 0.01653302,
+    "momentum_12_1": -0.04477824,
+    "abweichung_mittel_5j": -0.01378673,
+    "mittel_5j": 1.09845035,
+    "vol_1m": 0.05560577,
+    "vol_median_1j": 0.04659353,
+    "vol_verhaeltnis": 1.19342267,
+    "gd200": 1.14565137,
+    "abstand_gd200": -0.05441887,
+    "rendite_3m": -0.06831327,
+    "kurs_3m": 1.16273665,
+    "saison": 0.00237702,
+    "saison_quote": 0.54545455,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 1.20176423,
-    "tief": 1.09080994,
-    "vol_1j": 0.0561589,
+    "tief": 1.08131492,
+    "vol_1j": 0.05584769,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
@@ -1991,7 +1983,7 @@
     "zins_basis": 0.025,
     "zins_gegen": 0.03875,
     "zinsdifferenz": -0.01375,
-    "carry_risk": -0.24484097,
+    "carry_risk": -0.24620537,
     "zinsdifferenz_3m": -0.01375,
     "zins_trend": 0.0,
     "inflation_basis": 0.04028436,
@@ -2002,12 +1994,12 @@
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.056159,
+    "sigma": 0.055848,
     "t": {
      "k": {
-      "d": -0.054611,
+      "d": -0.054317,
       "b": 0.0,
-      "u": 0.057766,
+      "u": 0.057437,
       "q": "Basis: Wechselkurse folgen keinem verlässlichen Trend, die Basis nimmt den heutigen Kurs an. Upside und Downside: eine Jahresschwankung (Volatilität 6 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
@@ -2017,15 +2009,161 @@
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 1.091822,
+    "kurs": 1.083306,
     "waehrung": "USD",
     "dez": 4,
-    "stand": "2026-11-30",
+    "stand": "2026-12-07",
+    "termin": null,
+    "f": []
+   }
+  },
+  "bz-f": {
+   "symbol": "BZ=F",
+   "finnhub": null,
+   "name": "Brent-Öl",
+   "typ": "rohstoff",
+   "waehrung": "USD",
+   "dez": 2,
+   "kurs": 93.0199966430664,
+   "kurs_datum": "2026-12-07",
+   "hoch": 118.3499984741211,
+   "tief": 58.91999816894531,
+   "ziel": null,
+   "fwd_kgv": null,
+   "kgv_median": null,
+   "boersenwert_eur": null,
+   "isin": null,
+   "sektor": null,
+   "rendite_1w": -0.027597814321312475,
+   "rendite_ytd": 0.528677057939893,
+   "technik": "Verkaufen",
+   "zahlen": null,
+   "zahlen_staerke": null,
+   "zahlen_text": null,
+   "umsatz_yoy": null,
+   "gewinn_yoy": null,
+   "earnings": null,
+   "f": {
+    "momentum_12_1": 0.5537465,
+    "mittel_5j": 83.86710313,
+    "vol_1m": 0.36267261,
+    "vol_median_1j": 0.44747098,
+    "gd200": 95.81064991
+   },
+   "carry": null,
+   "py": {
+    "Momentum": {
+     "e": true,
+     "s": 100.0
+    },
+    "Pullback": {
+     "e": false,
+     "s": 42.62
+    },
+    "Value": {
+     "e": false,
+     "s": 28.17
+    },
+    "Vol-Regime": {
+     "e": true,
+     "s": 73.69
+    },
+    "Terminstruktur": {
+     "e": true,
+     "s": 100.0
+    },
+    "Trend": {
+     "e": false,
+     "s": 31.8
+    },
+    "Kurzfrist-Momentum": {
+     "e": false,
+     "s": 8.3
+    },
+    "Saisonalität": {
+     "e": true,
+     "s": 100.0
+    },
+    "Positionierung": {
+     "e": true,
+     "s": 100.0
+    },
+    "Volatilitätsniveau": {
+     "e": false,
+     "s": 0.0
+    }
+   },
+   "kz": {
+    "kurs": 93.01999664,
+    "abstand_hoch": 0.21402621,
+    "position_spanne": 0.57378426,
+    "momentum_12_1": 0.5537465,
+    "abweichung_mittel_5j": 0.10913568,
+    "mittel_5j": 83.86710313,
+    "vol_1m": 0.36267261,
+    "vol_median_1j": 0.44747098,
+    "vol_verhaeltnis": 0.81049415,
+    "gd200": 95.81064991,
+    "abstand_gd200": -0.02912675,
+    "rendite_3m": -0.05004087,
+    "kurs_3m": 97.91999817,
+    "saison": 0.04347355,
+    "saison_quote": 0.63636364,
+    "boersenwert_eur": null,
+    "umsatzwachstum": null,
+    "gewinnwachstum": null,
+    "kursziel_abstand": null,
+    "hoch": 118.34999847,
+    "tief": 58.91999817,
+    "vol_1j": 0.56938619,
+    "ziel": null,
+    "fwd_kgv": null,
+    "kgv_median": null,
+    "monat": "Januar",
+    "jahre": 11,
+    "ko_risiko": 0.02892562,
+    "kgv_rel": null,
+    "f1": 93.01999664,
+    "f2": 89.98999786,
+    "k1": "BZG27",
+    "k2": "BZH27",
+    "monate": 1,
+    "roll_rendite": 0.40404474,
+    "cot_perzentil": 0.21153846,
+    "cot_netto": 0.01578405,
+    "cot_wochen": 156
+   },
+   "sz": {
+    "m": "kurs",
+    "sigma": 0.569386,
+    "t": {
+     "k": {
+      "d": -0.434127,
+      "b": 0.0,
+      "u": 0.767182,
+      "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 57 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+     },
+     "e": {
+      "b": 0.404045,
+      "n": "Roll-Rendite",
+      "q": "Roll-Rendite aus der Terminkurve: +40,4 % pro Jahr (Backwardation), in allen Szenarien gleich."
+     }
+    },
+    "prognose": [
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
+    ],
+    "kurs": 93.019997,
+    "waehrung": "USD",
+    "dez": 2,
+    "stand": "2026-12-07",
     "termin": null,
     "f": []
    }
@@ -2037,18 +2175,18 @@
    "typ": "rohstoff",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 5.627999782562256,
-   "kurs_datum": "2026-11-30",
+   "kurs": 5.5920000076293945,
+   "kurs_datum": "2026-12-07",
    "hoch": 6.803500175476074,
-   "tief": 5.160999774932861,
+   "tief": 5.240499973297119,
    "ziel": null,
    "fwd_kgv": null,
    "kgv_median": null,
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.027569753428970056,
-   "rendite_ytd": -0.0003552987278865327,
+   "rendite_1w": 0.02380082698336161,
+   "rendite_ytd": -0.006749574784919332,
    "technik": "Verkaufen",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -2057,33 +2195,33 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.2892546,
-    "mittel_5j": 4.58177102,
-    "vol_1m": 0.35844297,
-    "vol_median_1j": 0.25705906,
-    "gd200": 6.214
+    "momentum_12_1": 0.18095057,
+    "mittel_5j": 4.5867488,
+    "vol_1m": 0.33803288,
+    "vol_median_1j": 0.25929678,
+    "gd200": 6.208675
    },
    "carry": null,
    "py": {
     "Momentum": {
      "e": true,
-     "s": 100.0
+     "s": 86.19
     },
     "Pullback": {
      "e": true,
-     "s": 64.56
+     "s": 65.61
     },
     "Value": {
      "e": false,
-     "s": 4.33
+     "s": 6.17
     },
     "Vol-Regime": {
      "e": false,
-     "s": 10.56
+     "s": 19.63
     },
     "Terminstruktur": {
      "e": false,
-     "s": 9.86
+     "s": 18.15
     },
     "Trend": {
      "e": false,
@@ -2095,83 +2233,83 @@
     },
     "Saisonalität": {
      "e": true,
-     "s": 86.51
+     "s": 82.5
     },
     "Positionierung": {
      "e": true,
-     "s": 99.23
+     "s": 100.0
     },
     "Volatilitätsniveau": {
      "e": true,
-     "s": 55.54
+     "s": 56.4
     }
    },
    "kz": {
-    "kurs": 5.62799978,
-    "abstand_hoch": 0.17277877,
-    "position_spanne": 0.28432261,
-    "momentum_12_1": 0.2892546,
-    "abweichung_mittel_5j": 0.22834593,
-    "mittel_5j": 4.58177102,
-    "vol_1m": 0.35844297,
-    "vol_median_1j": 0.25705906,
-    "vol_verhaeltnis": 1.39439929,
-    "gd200": 6.214,
-    "abstand_gd200": -0.09430322,
-    "rendite_3m": -0.14643214,
-    "kurs_3m": 6.59350014,
-    "saison": 0.02190647,
-    "saison_quote": 0.72727273,
+    "kurs": 5.59200001,
+    "abstand_hoch": 0.17807013,
+    "position_spanne": 0.22488803,
+    "momentum_12_1": 0.18095057,
+    "abweichung_mittel_5j": 0.21916422,
+    "mittel_5j": 4.5867488,
+    "vol_1m": 0.33803288,
+    "vol_median_1j": 0.25929678,
+    "vol_verhaeltnis": 1.30365243,
+    "gd200": 6.208675,
+    "abstand_gd200": -0.09932473,
+    "rendite_3m": -0.17020327,
+    "kurs_3m": 6.73899984,
+    "saison": 0.01950021,
+    "saison_quote": 0.63636364,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 6.80350018,
-    "tief": 5.16099977,
-    "vol_1j": 0.28670334,
+    "tief": 5.24049997,
+    "vol_1j": 0.28464428,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
-    "f1": 5.5170002,
-    "f2": 5.63000011,
-    "k1": "HGZ26",
-    "k2": "HGH27",
-    "monate": 3,
-    "roll_rendite": -0.08028413,
-    "cot_perzentil": 0.30769231,
-    "cot_netto": 0.09108832,
+    "f1": 5.59200001,
+    "f2": 5.65199995,
+    "k1": "HGH27",
+    "k2": "HGK27",
+    "monate": 2,
+    "roll_rendite": -0.06369421,
+    "cot_perzentil": 0.19230769,
+    "cot_netto": 0.06379767,
     "cot_wochen": 156
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.286703,
+    "sigma": 0.284644,
     "t": {
      "k": {
-      "d": -0.249266,
+      "d": -0.247718,
       "b": 0.0,
-      "u": 0.332029,
-      "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 29 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+      "u": 0.329289,
+      "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 28 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
-      "b": -0.080284,
+      "b": -0.063694,
       "n": "Roll-Rendite",
-      "q": "Roll-Rendite aus der Terminkurve: −8,0 % pro Jahr (Contango), in allen Szenarien gleich."
+      "q": "Roll-Rendite aus der Terminkurve: −6,4 % pro Jahr (Contango), in allen Szenarien gleich."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 5.628,
+    "kurs": 5.592,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-30",
+    "stand": "2026-12-07",
     "termin": null,
     "f": []
    }
@@ -2183,8 +2321,8 @@
    "typ": "rohstoff",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 44.54499816894531,
-   "kurs_datum": "2026-11-30",
+   "kurs": 46.01499938964844,
+   "kurs_datum": "2026-12-07",
    "hoch": 115.08000183105469,
    "tief": 40.051998138427734,
    "ziel": null,
@@ -2193,9 +2331,9 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.08553669634665684,
-   "rendite_ytd": -0.36485874949035113,
-   "technik": "Verkaufen",
+   "rendite_1w": 0.07216086898090568,
+   "rendite_ytd": -0.34389885608038806,
+   "technik": "Neutral",
    "zahlen": null,
    "zahlen_staerke": null,
    "zahlen_text": null,
@@ -2203,33 +2341,33 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.01370093,
-    "mittel_5j": 35.6985865,
-    "vol_1m": 0.64602225,
-    "vol_median_1j": 0.48317186,
-    "gd200": 66.5766048
+    "momentum_12_1": -0.0811652,
+    "mittel_5j": 35.78474999,
+    "vol_1m": 0.58799339,
+    "vol_median_1j": 0.5045688,
+    "gd200": 65.7484898
    },
    "carry": null,
    "py": {
     "Momentum": {
      "e": false,
-     "s": 45.43
+     "s": 22.94
     },
     "Pullback": {
      "e": true,
-     "s": 94.01
+     "s": 92.05
     },
     "Value": {
      "e": false,
-     "s": 0.44
+     "s": 0.0
     },
     "Vol-Regime": {
      "e": false,
-     "s": 16.3
+     "s": 33.47
     },
     "Terminstruktur": {
      "e": false,
-     "s": 11.63
+     "s": 22.23
     },
     "Trend": {
      "e": false,
@@ -2253,71 +2391,71 @@
     }
    },
    "kz": {
-    "kurs": 44.54499817,
-    "abstand_hoch": 0.61292147,
-    "position_spanne": 0.05988431,
-    "momentum_12_1": -0.01370093,
-    "abweichung_mittel_5j": 0.24780846,
-    "mittel_5j": 35.6985865,
-    "vol_1m": 0.64602225,
-    "vol_median_1j": 0.48317186,
-    "vol_verhaeltnis": 1.33704444,
-    "gd200": 66.5766048,
-    "abstand_gd200": -0.33092115,
-    "rendite_3m": -0.32732822,
-    "kurs_3m": 66.22100067,
-    "saison": 0.05164096,
-    "saison_quote": 0.63636364,
+    "kurs": 46.01499939,
+    "abstand_hoch": 0.60014773,
+    "position_spanne": 0.07947701,
+    "momentum_12_1": -0.0811652,
+    "abweichung_mittel_5j": 0.28588294,
+    "mittel_5j": 35.78474999,
+    "vol_1m": 0.58799339,
+    "vol_median_1j": 0.5045688,
+    "vol_verhaeltnis": 1.16533838,
+    "gd200": 65.7484898,
+    "abstand_gd200": -0.30013603,
+    "rendite_3m": -0.30592634,
+    "kurs_3m": 66.29699707,
+    "saison": 0.03237847,
+    "saison_quote": 0.72727273,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 115.08000183,
     "tief": 40.05199814,
-    "vol_1j": 0.67011491,
+    "vol_1j": 0.66959013,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.04958678,
     "kgv_rel": null,
-    "f1": 43.70999908,
-    "f2": 44.56499863,
-    "k1": "SIZ26",
-    "k2": "SIH27",
-    "monate": 3,
-    "roll_rendite": -0.0767418,
+    "f1": 46.01499939,
+    "f2": 46.44499969,
+    "k1": "SIH27",
+    "k2": "SIK27",
+    "monate": 2,
+    "roll_rendite": -0.05554961,
     "cot_perzentil": 0.03205128,
-    "cot_netto": 0.01041116,
+    "cot_netto": -0.0105479,
     "cot_wochen": 156
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.670115,
+    "sigma": 0.66959,
     "t": {
      "k": {
-      "d": -0.48835,
+      "d": -0.488082,
       "b": 0.0,
-      "u": 0.954462,
+      "u": 0.953437,
       "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 67 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
-      "b": -0.076742,
+      "b": -0.05555,
       "n": "Roll-Rendite",
-      "q": "Roll-Rendite aus der Terminkurve: −7,7 % pro Jahr (Contango), in allen Szenarien gleich."
+      "q": "Roll-Rendite aus der Terminkurve: −5,6 % pro Jahr (Contango), in allen Szenarien gleich."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 44.544998,
+    "kurs": 46.014999,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-30",
+    "stand": "2026-12-07",
     "termin": null,
     "f": []
    }
@@ -2329,8 +2467,8 @@
    "typ": "rohstoff",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 3689.800048828125,
-   "kurs_datum": "2026-11-30",
+   "kurs": 3792.0,
+   "kurs_datum": "2026-12-07",
    "hoch": 5318.39990234375,
    "tief": 3515.39990234375,
    "ziel": null,
@@ -2339,9 +2477,9 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.04961032921691233,
-   "rendite_ytd": -0.15003110598158298,
-   "technik": "Verkaufen",
+   "rendite_1w": 0.03442630516965006,
+   "rendite_ytd": -0.12648869763512427,
+   "technik": "Kaufen",
    "zahlen": null,
    "zahlen_staerke": null,
    "zahlen_text": null,
@@ -2349,21 +2487,21 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": -0.03212338,
-    "mittel_5j": 2769.1648391,
-    "vol_1m": 0.36365586,
-    "vol_median_1j": 0.23631785,
-    "gd200": 4409.38749634
+    "momentum_12_1": -0.03052086,
+    "mittel_5j": 2776.89579138,
+    "vol_1m": 0.33023552,
+    "vol_median_1j": 0.23827371,
+    "gd200": 4377.33449829
    },
    "carry": null,
    "py": {
     "Momentum": {
      "e": false,
-     "s": 39.29
+     "s": 39.83
     },
     "Pullback": {
      "e": true,
-     "s": 90.33
+     "s": 84.66
     },
     "Value": {
      "e": false,
@@ -2371,11 +2509,11 @@
     },
     "Vol-Regime": {
      "e": false,
-     "s": 0.0
+     "s": 11.4
     },
     "Terminstruktur": {
      "e": false,
-     "s": 15.28
+     "s": 22.02
     },
     "Trend": {
      "e": false,
@@ -2387,32 +2525,32 @@
     },
     "Saisonalität": {
      "e": true,
-     "s": 89.76
+     "s": 100.0
     },
     "Positionierung": {
      "e": true,
-     "s": 100.0
+     "s": 94.74
     },
     "Volatilitätsniveau": {
      "e": true,
-     "s": 54.03
+     "s": 53.58
     }
    },
    "kz": {
-    "kurs": 3689.80004883,
-    "abstand_hoch": 0.30621989,
-    "position_spanne": 0.09672776,
-    "momentum_12_1": -0.03212338,
-    "abweichung_mittel_5j": 0.33245952,
-    "mittel_5j": 2769.1648391,
-    "vol_1m": 0.36365586,
-    "vol_median_1j": 0.23631785,
-    "vol_verhaeltnis": 1.5388421,
-    "gd200": 4409.38749634,
-    "abstand_gd200": -0.16319442,
-    "rendite_3m": -0.17665959,
-    "kurs_3m": 4481.5,
-    "saison": 0.02385643,
+    "kurs": 3792.0,
+    "abstand_hoch": 0.2870036,
+    "position_spanne": 0.15341104,
+    "momentum_12_1": -0.03052086,
+    "abweichung_mittel_5j": 0.36555358,
+    "mittel_5j": 2776.89579138,
+    "vol_1m": 0.33023552,
+    "vol_median_1j": 0.23827371,
+    "vol_verhaeltnis": 1.3859503,
+    "gd200": 4377.33449829,
+    "abstand_gd200": -0.13371939,
+    "rendite_3m": -0.14575355,
+    "kurs_3m": 4439.0,
+    "saison": 0.0329713,
     "saison_quote": 0.72727273,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
@@ -2420,352 +2558,52 @@
     "kursziel_abstand": null,
     "hoch": 5318.39990234,
     "tief": 3515.39990234,
-    "vol_1j": 0.29032486,
+    "vol_1j": 0.29141984,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
-    "f1": 3647.30004883,
-    "f2": 3690.0,
-    "k1": "GCZ26",
-    "k2": "GCG27",
+    "f1": 3792.0,
+    "f2": 3827.69995117,
+    "k1": "GCG27",
+    "k2": "GCJ27",
     "monate": 2,
-    "roll_rendite": -0.06943081,
-    "cot_perzentil": 0.25,
-    "cot_netto": 0.25241152,
+    "roll_rendite": -0.05596042,
+    "cot_perzentil": 0.3525641,
+    "cot_netto": 0.26389846,
     "cot_wochen": 156
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.290325,
+    "sigma": 0.29142,
     "t": {
      "k": {
-      "d": -0.251979,
+      "d": -0.252798,
       "b": 0.0,
-      "u": 0.336862,
+      "u": 0.338326,
       "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 29 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      },
      "e": {
-      "b": -0.069431,
+      "b": -0.05596,
       "n": "Roll-Rendite",
-      "q": "Roll-Rendite aus der Terminkurve: −6,9 % pro Jahr (Contango), in allen Szenarien gleich."
+      "q": "Roll-Rendite aus der Terminkurve: −5,6 % pro Jahr (Contango), in allen Szenarien gleich."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 3689.800049,
+    "kurs": 3792.0,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-30",
-    "termin": null,
-    "f": [
-     {
-      "k": "vol",
-      "t": "Die Kurse schwanken gerade 1,5-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
-      "g": 2
-     }
-    ]
-   }
-  },
-  "bz-f": {
-   "symbol": "BZ=F",
-   "finnhub": null,
-   "name": "Brent-Öl",
-   "typ": "rohstoff",
-   "waehrung": "USD",
-   "dez": 2,
-   "kurs": 92.22000122070312,
-   "kurs_datum": "2026-11-30",
-   "hoch": 118.3499984741211,
-   "tief": 58.91999816894531,
-   "ziel": null,
-   "fwd_kgv": null,
-   "kgv_median": null,
-   "boersenwert_eur": null,
-   "isin": null,
-   "sektor": null,
-   "rendite_1w": -0.003780906074051349,
-   "rendite_ytd": 0.5155300498474684,
-   "technik": "Starker Verkauf",
-   "zahlen": null,
-   "zahlen_staerke": null,
-   "zahlen_text": null,
-   "umsatz_yoy": null,
-   "gewinn_yoy": null,
-   "earnings": null,
-   "f": {
-    "momentum_12_1": 0.81973698,
-    "mittel_5j": 83.77513488,
-    "vol_1m": 0.61733736,
-    "vol_median_1j": 0.44041687,
-    "gd200": 95.19959991
-   },
-   "carry": null,
-   "py": {
-    "Momentum": {
-     "e": true,
-     "s": 100.0
-    },
-    "Pullback": {
-     "e": false,
-     "s": 43.97
-    },
-    "Value": {
-     "e": false,
-     "s": 29.84
-    },
-    "Vol-Regime": {
-     "e": false,
-     "s": 9.83
-    },
-    "Terminstruktur": {
-     "e": true,
-     "s": 100.0
-    },
-    "Trend": {
-     "e": false,
-     "s": 30.44
-    },
-    "Kurzfrist-Momentum": {
-     "e": true,
-     "s": 61.95
-    },
-    "Saisonalität": {
-     "e": true,
-     "s": 62.35
-    },
-    "Positionierung": {
-     "e": true,
-     "s": 100.0
-    },
-    "Volatilitätsniveau": {
-     "e": false,
-     "s": 0.0
-    }
-   },
-   "kz": {
-    "kurs": 92.22000122,
-    "abstand_hoch": 0.22078578,
-    "position_spanne": 0.56032312,
-    "momentum_12_1": 0.81973698,
-    "abweichung_mittel_5j": 0.10080397,
-    "mittel_5j": 83.77513488,
-    "vol_1m": 0.61733736,
-    "vol_median_1j": 0.44041687,
-    "vol_verhaeltnis": 1.40171143,
-    "gd200": 95.19959991,
-    "abstand_gd200": -0.03129844,
-    "rendite_3m": 0.01911817,
-    "kurs_3m": 90.48999786,
-    "saison": 0.00741101,
-    "saison_quote": 0.63636364,
-    "boersenwert_eur": null,
-    "umsatzwachstum": null,
-    "gewinnwachstum": null,
-    "kursziel_abstand": null,
-    "hoch": 118.34999847,
-    "tief": 58.91999817,
-    "vol_1j": 0.56960827,
-    "ziel": null,
-    "fwd_kgv": null,
-    "kgv_median": null,
-    "monat": "Dezember",
-    "jahre": 11,
-    "ko_risiko": 0.02892562,
-    "kgv_rel": null,
-    "f1": 96.55000305,
-    "f2": 92.22000122,
-    "k1": "BZF27",
-    "k2": "BZG27",
-    "monate": 1,
-    "roll_rendite": 0.56343549,
-    "cot_perzentil": 0.23717949,
-    "cot_netto": 0.0201105,
-    "cot_wochen": 156
-   },
-   "sz": {
-    "m": "kurs",
-    "sigma": 0.569608,
-    "t": {
-     "k": {
-      "d": -0.434253,
-      "b": 0.0,
-      "u": 0.767574,
-      "q": "Basis: der Front-Month-Kurs bleibt, wie er ist; Rohstoffpreise haben auf ein Jahr keinen verlässlichen Trend. Upside und Downside: eine Jahresschwankung (Volatilität 57 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
-     },
-     "e": {
-      "b": 0.563435,
-      "n": "Roll-Rendite",
-      "q": "Roll-Rendite aus der Terminkurve: +56,3 % pro Jahr (Backwardation), in allen Szenarien gleich."
-     }
-    },
-    "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
-    ],
-    "kurs": 92.220001,
-    "waehrung": "USD",
-    "dez": 2,
-    "stand": "2026-11-30",
+    "stand": "2026-12-07",
     "termin": null,
     "f": []
-   }
-  },
-  "ndx": {
-   "symbol": "^NDX",
-   "finnhub": null,
-   "name": "Nasdaq 100",
-   "typ": "index",
-   "waehrung": "USD",
-   "dez": 2,
-   "kurs": 26726.390625,
-   "kurs_datum": "2026-11-27",
-   "hoch": 31224.470703125,
-   "tief": 22953.380859375,
-   "ziel": null,
-   "fwd_kgv": null,
-   "kgv_median": null,
-   "boersenwert_eur": null,
-   "isin": null,
-   "sektor": null,
-   "rendite_1w": 0.007894537197101315,
-   "rendite_ytd": 0.058477220200027435,
-   "technik": "Verkaufen",
-   "zahlen": null,
-   "zahlen_staerke": null,
-   "zahlen_text": null,
-   "umsatz_yoy": null,
-   "gewinn_yoy": null,
-   "earnings": null,
-   "f": {
-    "momentum_12_1": 0.19165129,
-    "mittel_5j": 19049.62770802,
-    "vol_1m": 0.47051798,
-    "vol_median_1j": 0.18281639,
-    "gd200": 28098.60420898
-   },
-   "carry": null,
-   "py": {
-    "Trend": {
-     "e": false,
-     "s": 19.48
-    },
-    "Momentum": {
-     "e": true,
-     "s": 88.33
-    },
-    "Pullback": {
-     "e": true,
-     "s": 81.35
-    },
-    "Vol-Regime": {
-     "e": false,
-     "s": 0.0
-    },
-    "Kurzfrist-Momentum": {
-     "e": false,
-     "s": 0.0
-    },
-    "VIX": {
-     "e": false,
-     "s": 30.95
-    },
-    "VIX-Kurve": {
-     "e": true,
-     "s": 50.1
-    },
-    "Kreditrisiko": {
-     "e": true,
-     "s": 74.33
-    },
-    "Saisonalität": {
-     "e": false,
-     "s": 46.01
-    },
-    "Knock-out-Risiko": {
-     "e": true,
-     "s": 100.0
-    }
-   },
-   "kz": {
-    "kurs": 26726.390625,
-    "abstand_hoch": 0.14405625,
-    "position_spanne": 0.45616839,
-    "momentum_12_1": 0.19165129,
-    "abweichung_mittel_5j": 0.40298756,
-    "mittel_5j": 19049.62770802,
-    "vol_1m": 0.47051798,
-    "vol_median_1j": 0.18281639,
-    "vol_verhaeltnis": 2.57371879,
-    "gd200": 28098.60420898,
-    "abstand_gd200": -0.04883565,
-    "rendite_3m": -0.09197158,
-    "kurs_3m": 29433.4296875,
-    "saison": -0.00239346,
-    "saison_quote": 0.63636364,
-    "boersenwert_eur": null,
-    "umsatzwachstum": null,
-    "gewinnwachstum": null,
-    "kursziel_abstand": null,
-    "hoch": 31224.47070312,
-    "tief": 22953.38085938,
-    "vol_1j": 0.23295912,
-    "ziel": null,
-    "fwd_kgv": null,
-    "kgv_median": null,
-    "monat": "Dezember",
-    "jahre": 11,
-    "ko_risiko": 0.0,
-    "kgv_rel": null,
-    "vix": 23.80999947,
-    "vix3m": 23.81999969,
-    "vix_struktur": 0.99958018,
-    "hy_spread": 0.0377,
-    "hy_datum": "26.11.2026"
-   },
-   "sz": {
-    "m": "kurs",
-    "sigma": 0.232959,
-    "t": {
-     "k": {
-      "d": -0.128595,
-      "b": 0.1,
-      "u": 0.388563,
-      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+18,6 % pro Jahr), gedeckelt auf +10 %. Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 23 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
-     }
-    },
-    "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
-    ],
-    "kurs": 26726.390625,
-    "waehrung": "USD",
-    "dez": 2,
-    "stand": "2026-11-27",
-    "termin": null,
-    "f": [
-     {
-      "k": "vol",
-      "t": "Die Kurse schwanken gerade 2,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
-      "g": 2
-     },
-     {
-      "k": "cagr",
-      "t": "Die Durchschnittsrendite der Vergangenheit (+18,6 %) ist für die Basis auf +10 % gedeckelt.",
-      "g": 1
-     }
-    ]
    }
   },
   "stoxx50e": {
@@ -2775,8 +2613,8 @@
    "typ": "index",
    "waehrung": null,
    "dez": 2,
-   "kurs": 6089.2001953125,
-   "kurs_datum": "2026-11-27",
+   "kurs": 6201.5400390625,
+   "kurs_datum": "2026-12-04",
    "hoch": 6551.22021484375,
    "tief": 5501.27978515625,
    "ziel": null,
@@ -2785,8 +2623,151 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.024781426158058784,
-   "rendite_ytd": 0.050546730387925454,
+   "rendite_1w": 0.018449031095492563,
+   "rendite_ytd": 0.0699282996841204,
+   "technik": "Starker Kauf",
+   "zahlen": null,
+   "zahlen_staerke": null,
+   "zahlen_text": null,
+   "umsatz_yoy": null,
+   "gewinn_yoy": null,
+   "earnings": null,
+   "f": {
+    "momentum_12_1": 0.09591168,
+    "mittel_5j": 4851.05014145,
+    "vol_1m": 0.21829933,
+    "vol_median_1j": 0.1382005,
+    "gd200": 6132.10104492
+   },
+   "carry": null,
+   "py": {
+    "Trend": {
+     "e": true,
+     "s": 57.08
+    },
+    "Momentum": {
+     "e": true,
+     "s": 69.18
+    },
+    "Pullback": {
+     "e": true,
+     "s": 51.13
+    },
+    "Vol-Regime": {
+     "e": false,
+     "s": 0.0
+    },
+    "Kurzfrist-Momentum": {
+     "e": false,
+     "s": 22.5
+    },
+    "VIX": {
+     "e": false,
+     "s": 41.65
+    },
+    "VIX-Kurve": {
+     "e": true,
+     "s": 59.65
+    },
+    "Kreditrisiko": {
+     "e": true,
+     "s": 84.0
+    },
+    "Saisonalität": {
+     "e": true,
+     "s": 72.55
+    },
+    "Knock-out-Risiko": {
+     "e": true,
+     "s": 100.0
+    }
+   },
+   "kz": {
+    "kurs": 6201.54003906,
+    "abstand_hoch": 0.05337634,
+    "position_spanne": 0.66695237,
+    "momentum_12_1": 0.09591168,
+    "abweichung_mittel_5j": 0.27839125,
+    "mittel_5j": 4851.05014145,
+    "vol_1m": 0.21829933,
+    "vol_median_1j": 0.1382005,
+    "vol_verhaeltnis": 1.57958425,
+    "gd200": 6132.10104492,
+    "abstand_gd200": 0.01132385,
+    "rendite_3m": -0.03299926,
+    "kurs_3m": 6413.16992188,
+    "saison": 0.0135329,
+    "saison_quote": 0.54545455,
+    "boersenwert_eur": null,
+    "umsatzwachstum": null,
+    "gewinnwachstum": null,
+    "kursziel_abstand": null,
+    "hoch": 6551.22021484,
+    "tief": 5501.27978516,
+    "vol_1j": 0.16411432,
+    "ziel": null,
+    "fwd_kgv": null,
+    "kgv_median": null,
+    "monat": "Januar",
+    "jahre": 11,
+    "ko_risiko": 0.0,
+    "kgv_rel": null,
+    "vix": 21.67000008,
+    "vix3m": 22.54000092,
+    "vix_struktur": 0.96140192,
+    "hy_spread": 0.0348,
+    "hy_datum": "03.12.2026"
+   },
+   "sz": {
+    "m": "kurs",
+    "sigma": 0.164114,
+    "t": {
+     "k": {
+      "d": -0.088998,
+      "b": 0.073479,
+      "u": 0.264933,
+      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+7,3 % pro Jahr). Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 16 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+     }
+    },
+    "prognose": [
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
+    ],
+    "kurs": 6201.540039,
+    "waehrung": "",
+    "dez": 2,
+    "stand": "2026-12-04",
+    "termin": null,
+    "f": [
+     {
+      "k": "vol",
+      "t": "Die Kurse schwanken gerade 1,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "g": 2
+     }
+    ]
+   }
+  },
+  "ndx": {
+   "symbol": "^NDX",
+   "finnhub": null,
+   "name": "Nasdaq 100",
+   "typ": "index",
+   "waehrung": "USD",
+   "dez": 2,
+   "kurs": 26895.390625,
+   "kurs_datum": "2026-12-04",
+   "hoch": 31224.470703125,
+   "tief": 22953.380859375,
+   "ziel": null,
+   "fwd_kgv": null,
+   "kgv_median": null,
+   "boersenwert_eur": null,
+   "isin": null,
+   "sektor": null,
+   "rendite_1w": 0.0063233379460494454,
+   "rendite_ytd": 0.0651703293715471,
    "technik": "Verkaufen",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -2795,25 +2776,25 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.11359345,
-    "mittel_5j": 4843.08907064,
-    "vol_1m": 0.23017974,
-    "vol_median_1j": 0.1382005,
-    "gd200": 6129.26324951
+    "momentum_12_1": 0.11054328,
+    "mittel_5j": 19093.12668496,
+    "vol_1m": 0.46908905,
+    "vol_median_1j": 0.18281639,
+    "gd200": 28161.82916992
    },
    "carry": null,
    "py": {
     "Trend": {
      "e": false,
-     "s": 45.91
+     "s": 21.89
     },
     "Momentum": {
      "e": true,
-     "s": 72.72
+     "s": 72.11
     },
     "Pullback": {
      "e": true,
-     "s": 56.84
+     "s": 79.55
     },
     "Vol-Regime": {
      "e": false,
@@ -2821,23 +2802,23 @@
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 13.39
+     "s": 0.0
     },
     "VIX": {
      "e": false,
-     "s": 30.95
+     "s": 41.65
     },
     "VIX-Kurve": {
      "e": true,
-     "s": 50.1
+     "s": 59.65
     },
     "Kreditrisiko": {
      "e": true,
-     "s": 74.33
+     "s": 84.0
     },
     "Saisonalität": {
      "e": true,
-     "s": 58.78
+     "s": 90.54
     },
     "Knock-out-Risiko": {
      "e": true,
@@ -2845,68 +2826,73 @@
     }
    },
    "kz": {
-    "kurs": 6089.20019531,
-    "abstand_hoch": 0.07052427,
-    "position_spanne": 0.55995597,
-    "momentum_12_1": 0.11359345,
-    "abweichung_mittel_5j": 0.25729676,
-    "mittel_5j": 4843.08907064,
-    "vol_1m": 0.23017974,
-    "vol_median_1j": 0.1382005,
-    "vol_verhaeltnis": 1.66554933,
-    "gd200": 6129.26324951,
-    "abstand_gd200": -0.00653636,
-    "rendite_3m": -0.04392851,
-    "kurs_3m": 6368.97998047,
-    "saison": 0.00526921,
-    "saison_quote": 0.63636364,
+    "kurs": 26895.390625,
+    "abstand_hoch": 0.13864383,
+    "position_spanne": 0.47660101,
+    "momentum_12_1": 0.11054328,
+    "abweichung_mittel_5j": 0.40864255,
+    "mittel_5j": 19093.12668496,
+    "vol_1m": 0.46908905,
+    "vol_median_1j": 0.18281639,
+    "vol_verhaeltnis": 2.56590256,
+    "gd200": 28161.82916992,
+    "abstand_gd200": -0.04497004,
+    "rendite_3m": -0.08965429,
+    "kurs_3m": 29544.15039062,
+    "saison": 0.02432108,
+    "saison_quote": 0.81818182,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
-    "hoch": 6551.22021484,
-    "tief": 5501.27978516,
-    "vol_1j": 0.16355561,
+    "hoch": 31224.47070312,
+    "tief": 22953.38085938,
+    "vol_1j": 0.23529462,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
-    "vix": 23.80999947,
-    "vix3m": 23.81999969,
-    "vix_struktur": 0.99958018,
-    "hy_spread": 0.0377,
-    "hy_datum": "26.11.2026"
+    "vix": 21.67000008,
+    "vix3m": 22.54000092,
+    "vix_struktur": 0.96140192,
+    "hy_spread": 0.0348,
+    "hy_datum": "03.12.2026"
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.163556,
+    "sigma": 0.235295,
     "t": {
      "k": {
-      "d": -0.089075,
-      "b": 0.072788,
-      "u": 0.263413,
-      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+7,3 % pro Jahr). Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 16 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+      "d": -0.130628,
+      "b": 0.1,
+      "u": 0.39181,
+      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+18,9 % pro Jahr), gedeckelt auf +10 %. Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 24 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 6089.200195,
-    "waehrung": "",
+    "kurs": 26895.390625,
+    "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": null,
     "f": [
      {
       "k": "vol",
-      "t": "Die Kurse schwanken gerade 1,7-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "t": "Die Kurse schwanken gerade 2,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
+     },
+     {
+      "k": "cagr",
+      "t": "Die Durchschnittsrendite der Vergangenheit (+18,9 %) ist für die Basis auf +10 % gedeckelt.",
+      "g": 1
      }
     ]
    }
@@ -2918,8 +2904,8 @@
    "typ": "index",
    "waehrung": "USD",
    "dez": 2,
-   "kurs": 7297.490234375,
-   "kurs_datum": "2026-11-27",
+   "kurs": 7297.06982421875,
+   "kurs_datum": "2026-12-04",
    "hoch": 7818.93017578125,
    "tief": 6343.72021484375,
    "ziel": null,
@@ -2928,8 +2914,8 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.016954157905838985,
-   "rendite_ytd": 0.06602735145350969,
+   "rendite_1w": -5.761023896544426e-05,
+   "rendite_ytd": 0.06596593736304879,
    "technik": "Verkaufen",
    "zahlen": null,
    "zahlen_staerke": null,
@@ -2938,25 +2924,25 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.14456362,
-    "mittel_5j": 5414.30044643,
-    "vol_1m": 0.31614969,
+    "momentum_12_1": 0.12247214,
+    "mittel_5j": 5425.00327148,
+    "vol_1m": 0.31071492,
     "vol_median_1j": 0.12315265,
-    "gd200": 7354.27096191
+    "gd200": 7367.26041016
    },
    "carry": null,
    "py": {
     "Trend": {
      "e": false,
-     "s": 45.17
+     "s": 44.05
     },
     "Momentum": {
      "e": true,
-     "s": 78.91
+     "s": 74.49
     },
     "Pullback": {
      "e": true,
-     "s": 55.56
+     "s": 55.58
     },
     "Vol-Regime": {
      "e": false,
@@ -2964,23 +2950,23 @@
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 5.23
+     "s": 4.49
     },
     "VIX": {
      "e": false,
-     "s": 30.95
+     "s": 41.65
     },
     "VIX-Kurve": {
      "e": true,
-     "s": 50.1
+     "s": 59.65
     },
     "Kreditrisiko": {
      "e": true,
-     "s": 74.33
+     "s": 84.0
     },
     "Saisonalität": {
-     "e": false,
-     "s": 48.15
+     "e": true,
+     "s": 73.48
     },
     "Knock-out-Risiko": {
      "e": true,
@@ -2988,67 +2974,67 @@
     }
    },
    "kz": {
-    "kurs": 7297.49023438,
-    "abstand_hoch": 0.06668942,
-    "position_spanne": 0.64653171,
-    "momentum_12_1": 0.14456362,
-    "abweichung_mittel_5j": 0.34781775,
-    "mittel_5j": 5414.30044643,
-    "vol_1m": 0.31614969,
+    "kurs": 7297.06982422,
+    "abstand_hoch": 0.06674319,
+    "position_spanne": 0.64624673,
+    "momentum_12_1": 0.12247214,
+    "abweichung_mittel_5j": 0.34508118,
+    "mittel_5j": 5425.00327148,
+    "vol_1m": 0.31071492,
     "vol_median_1j": 0.12315265,
-    "vol_verhaeltnis": 2.56713671,
-    "gd200": 7354.27096191,
-    "abstand_gd200": -0.00772078,
-    "rendite_3m": -0.0537192,
-    "kurs_3m": 7711.75976562,
-    "saison": -0.00110973,
-    "saison_quote": 0.54545455,
+    "vol_verhaeltnis": 2.52300635,
+    "gd200": 7367.26041016,
+    "abstand_gd200": -0.00952737,
+    "rendite_3m": -0.05461227,
+    "kurs_3m": 7718.60009766,
+    "saison": 0.01409,
+    "saison_quote": 0.63636364,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
     "gewinnwachstum": null,
     "kursziel_abstand": null,
     "hoch": 7818.93017578,
     "tief": 6343.72021484,
-    "vol_1j": 0.15011647,
+    "vol_1j": 0.15097062,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
-    "vix": 23.80999947,
-    "vix3m": 23.81999969,
-    "vix_struktur": 0.99958018,
-    "hy_spread": 0.0377,
-    "hy_datum": "26.11.2026"
+    "vix": 21.67000008,
+    "vix3m": 22.54000092,
+    "vix_struktur": 0.96140192,
+    "hy_spread": 0.0348,
+    "hy_datum": "03.12.2026"
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.150116,
+    "sigma": 0.150971,
     "t": {
      "k": {
-      "d": -0.053331,
+      "d": -0.05414,
       "b": 0.1,
-      "u": 0.278167,
+      "u": 0.279259,
       "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+12,7 % pro Jahr), gedeckelt auf +10 %. Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 15 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 7297.490234,
+    "kurs": 7297.069824,
     "waehrung": "USD",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": null,
     "f": [
      {
       "k": "vol",
-      "t": "Die Kurse schwanken gerade 2,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "t": "Die Kurse schwanken gerade 2,5-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
      },
      {
@@ -3066,8 +3052,8 @@
    "typ": "index",
    "waehrung": "EUR",
    "dez": 2,
-   "kurs": 25441.240234375,
-   "kurs_datum": "2026-11-27",
+   "kurs": 25917.05078125,
+   "kurs_datum": "2026-12-04",
    "hoch": 26771.880859375,
    "tief": 22300.75,
    "ziel": null,
@@ -3076,9 +3062,9 @@
    "boersenwert_eur": null,
    "isin": null,
    "sektor": null,
-   "rendite_1w": 0.025741507830956856,
-   "rendite_ytd": 0.03882458774919062,
-   "technik": "Verkaufen",
+   "rendite_1w": 0.018702333003094207,
+   "rendite_ytd": 0.05825303112107827,
+   "technik": "Starker Kauf",
    "zahlen": null,
    "zahlen_staerke": null,
    "zahlen_text": null,
@@ -3086,25 +3072,25 @@
    "gewinn_yoy": null,
    "earnings": null,
    "f": {
-    "momentum_12_1": 0.09241558,
-    "mittel_5j": 19095.09495985,
-    "vol_1m": 0.22847758,
+    "momentum_12_1": 0.0955908,
+    "mittel_5j": 19135.24679439,
+    "vol_1m": 0.21535732,
     "vol_median_1j": 0.14172588,
-    "gd200": 25003.41967773
+    "gd200": 25017.93347656
    },
    "carry": null,
    "py": {
     "Trend": {
      "e": true,
-     "s": 60.94
+     "s": 72.46
     },
     "Momentum": {
      "e": true,
-     "s": 68.48
+     "s": 69.12
     },
     "Pullback": {
      "e": false,
-     "s": 49.7
+     "s": 31.93
     },
     "Vol-Regime": {
      "e": false,
@@ -3112,23 +3098,23 @@
     },
     "Kurzfrist-Momentum": {
      "e": false,
-     "s": 33.03
+     "s": 47.1
     },
     "VIX": {
      "e": false,
-     "s": 30.95
+     "s": 41.65
     },
     "VIX-Kurve": {
      "e": true,
-     "s": 50.1
+     "s": 59.65
     },
     "Kreditrisiko": {
      "e": true,
-     "s": 74.33
+     "s": 84.0
     },
     "Saisonalität": {
      "e": true,
-     "s": 62.09
+     "s": 67.89
     },
     "Knock-out-Risiko": {
      "e": true,
@@ -3136,20 +3122,20 @@
     }
    },
    "kz": {
-    "kurs": 25441.24023438,
-    "abstand_hoch": 0.04970292,
-    "position_spanne": 0.70239282,
-    "momentum_12_1": 0.09241558,
-    "abweichung_mittel_5j": 0.33234426,
-    "mittel_5j": 19095.09495985,
-    "vol_1m": 0.22847758,
+    "kurs": 25917.05078125,
+    "abstand_hoch": 0.03193015,
+    "position_spanne": 0.80881121,
+    "momentum_12_1": 0.0955908,
+    "abweichung_mittel_5j": 0.35441424,
+    "mittel_5j": 19135.24679439,
+    "vol_1m": 0.21535732,
     "vol_median_1j": 0.14172588,
-    "vol_verhaeltnis": 1.61210908,
-    "gd200": 25003.41967773,
-    "abstand_gd200": 0.01751043,
-    "rendite_3m": -0.02036453,
-    "kurs_3m": 25970.109375,
-    "saison": 0.00725141,
+    "vol_verhaeltnis": 1.51953414,
+    "gd200": 25017.93347656,
+    "abstand_gd200": 0.03593891,
+    "rendite_3m": -0.00348283,
+    "kurs_3m": 26007.63085938,
+    "saison": 0.01073449,
     "saison_quote": 0.63636364,
     "boersenwert_eur": null,
     "umsatzwachstum": null,
@@ -3157,46 +3143,46 @@
     "kursziel_abstand": null,
     "hoch": 26771.88085938,
     "tief": 22300.75,
-    "vol_1j": 0.16733348,
+    "vol_1j": 0.16745112,
     "ziel": null,
     "fwd_kgv": null,
     "kgv_median": null,
-    "monat": "Dezember",
+    "monat": "Januar",
     "jahre": 11,
     "ko_risiko": 0.0,
     "kgv_rel": null,
-    "vix": 23.80999947,
-    "vix3m": 23.81999969,
-    "vix_struktur": 0.99958018,
-    "hy_spread": 0.0377,
-    "hy_datum": "26.11.2026"
+    "vix": 21.67000008,
+    "vix3m": 22.54000092,
+    "vix_struktur": 0.96140192,
+    "hy_spread": 0.0348,
+    "hy_datum": "03.12.2026"
    },
    "sz": {
     "m": "kurs",
-    "sigma": 0.167333,
+    "sigma": 0.167451,
     "t": {
      "k": {
-      "d": -0.076498,
-      "b": 0.091717,
-      "u": 0.290571,
-      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+9,2 % pro Jahr). Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 17 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
+      "d": -0.075782,
+      "b": 0.092692,
+      "u": 0.291876,
+      "q": "Basis: Durchschnittsrendite der letzten 10 Jahre (+9,3 % pro Jahr). Vergangene Renditen sind keine Zusage für die Zukunft. Upside und Downside: eine Jahresschwankung (Volatilität 17 %) darüber und darunter; bei normal verteilten Renditen liegen etwa zwei von drei Jahren in dieser Spanne."
      }
     },
     "prognose": [
-     "2027-03-01",
-     "2027-06-01",
-     "2027-08-31",
-     "2027-11-30"
+     "2027-03-08",
+     "2027-06-08",
+     "2027-09-07",
+     "2027-12-07"
     ],
-    "kurs": 25441.240234,
+    "kurs": 25917.050781,
     "waehrung": "EUR",
     "dez": 2,
-    "stand": "2026-11-27",
+    "stand": "2026-12-04",
     "termin": null,
     "f": [
      {
       "k": "vol",
-      "t": "Die Kurse schwanken gerade 1,6-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
+      "t": "Die Kurse schwanken gerade 1,5-mal so stark wie im Jahresmittel: die Spanne der Szenarien kann zu eng sein.",
       "g": 2
      }
     ]
@@ -4650,10 +4636,10 @@
  },
  "fx": {
   "EUR": 1.0,
-  "CHF": 1.091599941253662,
-  "CNY": 0.13765999674797058,
-  "HKD": 0.11694999784231186,
-  "JPY": 0.0057367002591490746,
-  "USD": 0.9157999753952026
+  "CHF": 1.0822999477386475,
+  "CNY": 0.13841000199317932,
+  "HKD": 0.11779999732971191,
+  "JPY": 0.005743799731135368,
+  "USD": 0.9230999946594238
  }
 }
